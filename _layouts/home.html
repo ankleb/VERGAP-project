@@ -16,7 +16,7 @@ layout: default
       <div class="lede">{{ content }}</div>
       <p class="buttons">
         <a class="button button-primary" href="{{ '/project/' | relative_url }}">About the project</a>
-        <a class="button button-secondary" href="{{ '/text/introduction/' | relative_url }}">Read the introduction</a>
+        <a class="button button-secondary" href="{{ '/schreibstube/introduction/' | relative_url }}">Read the introduction</a>
       </p>
     </div>
     <aside class="card text-card" aria-labelledby="text-card-title">
@@ -27,7 +27,6 @@ layout: default
   </div>
 </section>
 
-{%- comment -%} {%- assign section = site.data.menu | where: "url", "/text/" | first %} {%- endcomment -%}
 {%- assign section = site.data.menu | where: "home_cards", true | first %}
 <section class="wrap home-section">
   <h2>{{ section.title }}</h2>
