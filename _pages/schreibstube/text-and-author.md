@@ -1,6 +1,6 @@
 ---
-title: Introduction
-permalink: /schreibstube/introduction/
+title: The Text and Its Author
+permalink: /schreibstube/text-and-author/
 description: Prakāśavarṣa and the Gaṇapāṭhavivṛti
 last_updated: 2026-11-09
 references: true

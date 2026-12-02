@@ -13,8 +13,9 @@
   url: /schreibstube/
   children:
     # "description" is shown on the home-page cards
-    - title: Introduction
-      url: /schreibstube/introduction/
+    - overview_title: Introduction
+    - title: The Text and Its Author
+      url: /schreibstube/text-and-author/
       description: Prakāśavarṣa, the *gaṇapāṭha*, and the *Gaṇapāṭhavivṛti*.
     - title: Method
       url: /schreibstube/method/
