@@ -1,6 +1,6 @@
 ---
-title: About
-permalink: /about/
+title: The Researcher
+permalink: /researcher/
 ---
 
 TODO: Short biography.

@@ -5,6 +5,9 @@
 - title: The Project
   url: /project/
 
+- title: The Researcher
+  url: /researcher/
+
 - title: The Text and Its Author
   url: /text/
   children:
@@ -24,9 +27,6 @@
 
 - title: News
   url: /news/
-
-- title: About
-  url: /about/
 
 # Later, once the comparative resource exists:
 # - title: Comparative Resource
