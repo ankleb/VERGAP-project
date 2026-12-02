@@ -9,6 +9,7 @@
   url: /researcher/
 
 - title: The Text and Its Author
+  home_cards: true
   url: /text/
   children:
     # "description" is shown on the home-page cards

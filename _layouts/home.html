@@ -27,7 +27,8 @@ layout: default
   </div>
 </section>
 
-{%- assign section = site.data.menu | where: "url", "/text/" | first %}
+<!-- {%- assign section = site.data.menu | where: "url", "/text/" | first %} -->
+{%- assign section = site.data.menu | where: "home_cards", true | first %}
 <section class="wrap home-section">
   <h2>{{ section.title }}</h2>
   <div class="card-grid">
