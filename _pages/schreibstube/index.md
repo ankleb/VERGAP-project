@@ -1,6 +1,6 @@
 ---
 title: The Text and Its Author
-permalink: /text/
+permalink: /schreibstube/
 description: The Gaṇapāṭhavivṛti of Prakāśavarṣa
 ---
 

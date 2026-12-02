@@ -1,6 +1,6 @@
 ---
 title: Method
-permalink: /text/method/
+permalink: /schreibstube/method/
 description: Transcription, collation and editing with Saktumiva and TST
 last_updated: 2026-11-09
 references: true

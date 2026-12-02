@@ -8,20 +8,22 @@
 - title: The Researcher
   url: /researcher/
 
-- title: The Text and Its Author
+- title: Work in Progress
   home_cards: true
-  url: /text/
+  url: /schreibstube/
   children:
     # "description" is shown on the home-page cards
     - title: Introduction
-      url: /text/introduction/
-      description: Prakāśavarṣa and his commentary on the gaṇapāṭha.
+      url: /schreibstube/introduction/
+      description: Prakāśavarṣa, the *gaṇapāṭha*, and the *Gaṇapāṭhavivṛti*.
     - title: Method
-      url: /text/method/
+      url: /schreibstube/method/
       description: TEI transcription, alignment and editing with Saktumiva.
     - title: Edition and Transcriptions
-      url: /text/edition/
+      url: /schreibstube/edition/
       description: The evolving text and the manuscript witnesses.
+    - title: Project's Evolving Bibliography
+      url: /schreibstube/work-bibligraphy/
 
 - title: Outputs
   url: /outputs/

@@ -1,7 +1,7 @@
 ---
-title: Introduction
-permalink: /text/introduction/
-description: Prakāśavarṣa and the Gaṇapāṭhavivṛti
+title: Project's Evolving Bibliography
+permalink: /schreibstube/work-bibligraphy/
+description: An evolcing Collection of Publications Relevant for the Project
 last_updated: 2026-11-09
 references: true
 ---

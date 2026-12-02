@@ -1,6 +1,6 @@
 ---
 title: Edition and Transcriptions
-permalink: /text/edition/
+permalink: /schreibstube/edition/
 description: Work in progress, updated frequently
 ---
 
