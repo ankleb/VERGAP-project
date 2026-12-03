@@ -6,7 +6,7 @@ last_updated: 2026-11-09
 references: true
 ---
 
-TODO: Academic-style introduction to the author and the text.
+TODO: intro to the Prakāśavarṣa and the GPV.
 
 Cite works from `_bibliography/references.bib` like this:
 `{% raw %}{% cite key %}{% endraw %}` or with a page number
