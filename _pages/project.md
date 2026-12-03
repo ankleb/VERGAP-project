@@ -1,10 +1,10 @@
 ---
 title: The Project
 permalink: /project/
-description: Verse, Grammar, Pedagogy — an MSCA Postdoctoral Fellowship at the University of Hamburg
+description: VERGAP—Verse, Grammar, Pedagogy. The <i>Gaṇapāṭhavivṛtti</i>, a Ninth-Century Kashmiri Teaching Text on Pāṇini’s Lists
 ---
 
-TODO: Official project description (aims, objectives, expected outcomes).
+The project VERGAP undertakes the first critical edition and analysis of the <i>Gaṇapāṭhavivṛtti</i> (GPV), a ninth-century Kashmiri text that versifies and interprets Pāṇini’s <i>Gaṇapāṭha</i> for pedagogical use. Unknown and unpublished until now, the GPV offers a rare, stand-alone witness to the lexical lists that underlie the <i>Aṣṭādhyāyī</i>. By editing and annotating this text, examining its pedagogical design, and conducting focused lexical case studies, VERGAP will provide both a datable anchor for Gaṇapāṭha studies and a model of open, reproducible philology.
 
 ## Funding
 
