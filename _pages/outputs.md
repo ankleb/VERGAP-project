@@ -22,3 +22,7 @@ description: Publications, datasets, releases and other deliverables
 ## Talks and presentations
 
 {% bibliography --file outputs --query @*[keywords~=talk] --group_by none %}
+
+## Earlier publications related to the project
+
+{% bibliography --file outputs --query @*[keywords~=earlier] --group_by none %}
