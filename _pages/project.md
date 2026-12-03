@@ -16,5 +16,6 @@ The project VERGAP undertakes the first critical edition and analysis of the <i>
 - Duration: {{ site.project_dates }}
 - Host institution: <span lang="de">Universität Hamburg, Abteilung für Kultur und Geschichte Indiens und Tibets</span>
 - [Project record on CORDIS]({{ site.cordis_url }})
+- [Press release, Universität Hamburg (June 2026)](https://www.uni-hamburg.de/en/newsroom/presse/2026/pm24.html)
 
 {{ site.eu_disclaimer }}
