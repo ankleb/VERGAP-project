@@ -33,7 +33,7 @@ One-time setup on GitHub: **Settings → Pages → Source: GitHub Actions**.
 | Links to the edition and transcriptions | `_data/text_links.yml` |
 | Home page text | `_pages/index.md` |
 | Project, About, Outputs, News pages | `_pages/*.md` |
-| "The Text and Its Author" section | `_pages/text/` |
+| "Work in Progress" section (Introduction, The Text and Its Author, Method, …) | `_pages/schreibstube/` |
 | News and blog posts | `_posts/YYYY-MM-DD-title.md` |
 | Works cited | `_bibliography/references.bib` |
 | Your own outputs (Outputs page) | `_bibliography/outputs.bib` |
