@@ -7,6 +7,8 @@
 #   url:          the public view (keep exactly as published)
 #   source_file:  the file's path inside ankleb/VERGAP; used to show the
 #                 "last updated" date, read live from GitHub in the visitor's browser
+#   status:       optional; for a witness that is not public yet, leave out url
+#                 and source_file and write a short status line here instead
 #
 # Every page that mentions the edition or a transcription takes its link from
 # here, so if an address ever changes, change it once, here.
@@ -24,4 +26,10 @@ witnesses:
     siglum: "TODO: siglum"
     url: https://ankleb.github.io/VERGAP/witnesses/kurukshetra_235.xml?facs=3
     source_file: witnesses/kurukshetra_235.xml
+    note: "TODO: shelfmark, library, short description."
+  - title: Wai manuscript
+    siglum: W
+    # No url yet: the entry is shown without a link, with the status below.
+    # When the transcription is public again, add url and source_file back.
+    status: "Transcription coming soon. Digital copies have been formally requested from the Pāṭhaśālā in Wai."
     note: "TODO: shelfmark, library, short description."
