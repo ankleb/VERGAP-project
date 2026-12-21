@@ -10,15 +10,14 @@
   <link rel="icon" href="{{ '/assets/img/logo/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="icon" href="{{ '/assets/img/logo/favicon-32.png' | relative_url }}" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="{{ '/assets/img/logo/apple-touch-icon.png' | relative_url }}">
-  <meta name="theme-color" content="#2b241d">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="{{ '/assets/fonts/Luciole-Regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   {%- comment -%} ?v=… changes on every build, so browsers never mix an old stylesheet with a new page {%- endcomment %}
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
+  {% include find-section.html %}
   {% include header.html %}
   <main id="content">
     {{ content }}

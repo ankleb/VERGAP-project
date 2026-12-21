@@ -1,0 +1,17 @@
+{%- comment -%}
+  Works out which menu section the current page belongs to, so the menu can
+  mark it and the page can show the section's side navigation.
+  Sets: current_section (the menu item) — or nothing on the home page.
+{%- endcomment -%}
+{%- assign current_section = nil -%}
+{%- for item in site.data.menu -%}
+  {%- if page.url == item.url -%}{%- assign current_section = item -%}{%- endif -%}
+  {%- for child in item.children -%}
+    {%- if page.url == child.url -%}{%- assign current_section = item -%}{%- endif -%}
+    {%- for grandchild in child.children -%}
+      {%- if page.url == grandchild.url -%}{%- assign current_section = item -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- if page.collection == 'notes' and item.url == '/research/notes/' -%}{%- assign current_section = item -%}{%- endif -%}
+  {%- if page.collection == 'posts' and item.url == '/news/' -%}{%- assign current_section = item -%}{%- endif -%}
+{%- endfor -%}

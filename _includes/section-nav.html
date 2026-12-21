@@ -1,0 +1,23 @@
+{%- comment -%}
+  The list of pages in the current section, shown beside the text.
+{%- endcomment -%}
+{%- if current_section and current_section.children and current_section.children.size > 1 %}
+<nav class="section-nav" aria-label="{{ current_section.title | strip_html }}">
+  <p>{{ current_section.title }}</p>
+  <ul>
+    {%- for child in current_section.children %}
+    <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}{% if child.empty %} class="empty"{% endif %}>{{ child.title }}</a>
+      {%- if child.children %}
+      <ul>
+        {%- for g in child.children %}
+        <li><a href="{{ g.url | relative_url }}"{% if page.url == g.url %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</nav>
+{%- else %}
+<div></div>
+{%- endif %}

@@ -2,28 +2,31 @@
 layout: default
 ---
 {%- comment -%}
-  An ordinary page. Optional front matter:
+  An ordinary page, with the list of pages in its section on the left.
+  Optional front matter:
     description:   one line shown under the title
     last_updated:  YYYY-MM-DD, shown as "Last updated …"
     references:    true  → adds a list of all works cited on this page
+    empty:         true  → shows "This page is planned and still empty."
 {%- endcomment -%}
-<header class="page-hero">
-  <div class="wrap">
+{% include find-section.html %}
+<div class="wrap with-nav">
+  {% include section-nav.html %}
+  <article class="page-body">
+    {%- if current_section %}<p class="crumb">{{ current_section.title }}</p>{% endif %}
     <h1>{{ page.title }}</h1>
     {%- if page.description %}<p class="page-desc">{{ page.description }}</p>{% endif %}
     {%- if page.last_updated %}<p class="meta">Last updated {{ page.last_updated | date: '%-d %B %Y' }}</p>{% endif %}
-  </div>
-</header>
+    <div class="prose">
+      {%- if page.empty %}<p class="meta">This page is planned and still empty.</p>{% endif %}
+      {{ content }}
 
-<article class="wrap page-body">
-  <div class="prose">
-    {{ content }}
-
-    {%- if page.references %}
-    <h2 id="references">References</h2>
-    <div class="bibliography-list">
-      {% bibliography --cited --group_by none --sort_by author,year --order ascending,ascending %}
+      {%- if page.references %}
+      <h2 id="references">References</h2>
+      <div class="bibliography-list">
+        {% bibliography --cited --group_by none --sort_by author,year --order ascending,ascending %}
+      </div>
+      {%- endif %}
     </div>
-    {%- endif %}
-  </div>
-</article>
+  </article>
+</div>

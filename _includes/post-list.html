@@ -1,17 +1,27 @@
 {%- comment -%}
-  A list of news items. Optional: {% include post-list.html limit=3 %}
+  A list of dated entries, newest first.
+    {% include post-list.html %}                  news items (_posts/)
+    {% include post-list.html limit=3 %}          the latest three
+    {% include post-list.html collection="notes" %} research notes (_notes/)
 {%- endcomment -%}
 {%- assign n = include.limit | default: 1000 -%}
+{%- if include.collection == 'notes' -%}
+  {%- assign entries = site.notes | sort: 'date' | reverse -%}
+  {%- assign none = 'No research notes yet.' -%}
+{%- else -%}
+  {%- assign entries = site.posts -%}
+  {%- assign none = 'No news yet.' -%}
+{%- endif %}
 <ul class="post-list">
-  {%- for post in site.posts limit: n %}
+  {%- for post in entries limit: n %}
   <li>
-    <span class="post-date">{{ post.date | date: '%-d %b %Y' }}</span>
+    <span class="post-date">{{ post.date | date: '%-d %B %Y' }}</span>
     <div>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.category %} <span class="label">{{ post.category }}</span>{% endif %}
-      {%- if post.description %}<p class="post-desc">{{ post.description }}</p>{% endif %}
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {%- if post.description %} <span class="post-desc">{{ post.description }}</span>{% endif %}
     </div>
   </li>
   {%- else %}
-  <li>No news yet.</li>
+  <li><span></span><div class="meta">{{ none }}</div></li>
   {%- endfor %}
 </ul>

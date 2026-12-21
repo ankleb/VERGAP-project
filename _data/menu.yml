@@ -1,38 +1,92 @@
-# The site menu, in order. To rename a section, change its "title".
-# "children" makes a drop-down. Links starting with http go to other sites.
+# The site menu, in order.
+#
+#   title:        the name shown in the menu
+#   url:          the page's address (the section's first page)
+#   description:  one line shown for the section on the home page
+#   children:     the pages in the drop-down, in order
+#   children inside a child: a third level, shown indented under it
+#   empty: true   marks a planned page that has no text yet
+#   about: true   shows the item apart, at the right end of the menu
+#
 # Comment out a line with # to hide it without deleting it.
 
-- title: The Project
-  url: /project/
-
-- title: The Researcher
-  url: /researcher/
-
-- title: Work in Progress
-  home_cards: true
-  url: /schreibstube/
+- title: Prakāśavarṣa
+  url: /prakasavarsa/
+  description: The author, his identity, the <i>Laghuṭīkā</i>, and his verses in the anthologies.
   children:
-    # "description" is shown on the home-page cards
-    - overview_title: Introduction
-    - title: The Text and Its Author
-      url: /schreibstube/text-and-author/
-      description: Prakāśavarṣa, the *gaṇapāṭha*, and the *Gaṇapāṭhavivṛti*.
-    - title: Method
-      url: /schreibstube/method/
-      description: TEI transcription, alignment and editing with Saktumiva.
-    - title: Edition and Transcriptions
-      url: /schreibstube/edition/
-      description: The evolving text and the manuscript witnesses.
-    - title: Project's Evolving Bibliography
-      url: /schreibstube/work-bibliography/
-      description: List of References to Relevant Publications
+    - title: Introduction to the author
+      url: /prakasavarsa/
+    - title: The identity of Prakāśavarṣa
+      url: /prakasavarsa/identity/
+    - title: The <i>Laghuṭīkā</i>
+      url: /prakasavarsa/laghutika/
+    - title: Verses in the anthologies
+      url: /prakasavarsa/verses/
 
-- title: Outputs
-  url: /outputs/
+- title: Gaṇapāṭhavivṛti
+  url: /gpv/
+  description: The text and its evolving critical edition, with the manuscript transcriptions and the method behind them.
+  children:
+    - title: Introduction to the text
+      url: /gpv/
+    - title: The Gaṇapāṭha and its sources
+      url: /gpv/ganapatha/
+    - title: Edition and transcripts
+      url: /gpv/edition/
+    - title: Method
+      url: /gpv/method/
+      children:
+        - title: Saktumiva2
+          url: /gpv/method/saktumiva/
+        - title: TST
+          url: /gpv/method/tst/
+    - title: Teaching technical knowledge
+      url: /gpv/teaching/
+      empty: true
+    - title: Lexical case studies
+      url: /gpv/case-studies/
+      empty: true
+
+- title: Gaṇapāṭha Concordance
+  url: /concordance/
+  description: The texts that transmit the gaṇas, by date and grammatical school. The concordance itself is under construction.
+  children:
+    - title: Introduction
+      url: /concordance/
+    - title: Texts by date and school
+      url: /concordance/texts/
+    - title: The concordance
+      url: /concordance/viewer/
+
+- title: Research
+  url: /research/notes/
+  description: Research notes, outputs, and the evolving research bibliography.
+  children:
+    - title: Research notes
+      url: /research/notes/
+    - title: Outputs
+      url: /research/outputs/
+    - title: Research bibliography
+      url: /research/bibliography/
 
 - title: News
   url: /news/
+  children:
+    - title: News
+      url: /news/
+    - title: Conference
+      url: /news/conference/
+      empty: true
 
-# Later, once the comparative resource exists:
-# - title: Comparative Resource
-#   url: https://ankleb.github.io/REPOSITORY-NAME/
+- title: About
+  url: /about/
+  about: true
+  children:
+    - title: The project and its funding
+      url: /about/
+    - title: The researcher
+      url: /about/researcher/
+    - title: Contact
+      url: /about/contact/
+    - title: About this site
+      url: /about/site/

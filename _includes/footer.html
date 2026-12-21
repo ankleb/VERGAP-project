@@ -1,37 +1,33 @@
 {%- comment -%}
   Footer on every page. Funding texts are set in _config.yml.
-  TODO: add the official EU emblem ("Funded by the European Union") and the
-  Universität Hamburg logo as images in assets/img/, then replace the two
-  placeholders below.
+  The EU emblem with "Funded by the European Union" and the full disclaimer
+  are required by Article 17 of the grant agreement. The emblem must be at
+  least as prominent as the Universität Hamburg logo.
 {%- endcomment -%}
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    {%- comment -%}
-      EU emblem with "Funded by the European Union" (required by Article 17 of
-      the grant agreement). Official "NEG" version for dark backgrounds from the
-      EU download package, converted to SVG with the official colours
-      (#003399 blue, #FFCC00 yellow).
-    {%- endcomment %}
+<footer class="site-footer wrap">
+  <div class="footer-logos">
     <span class="footer-eu">
       <img src="{{ '/assets/img/logo/eu-funded-by-neg.svg' | relative_url }}" alt="Funded by the European Union" width="251" height="56">
     </span>
-    <div class="funding">
-      <p class="funding-statement">{{ site.funding_statement }}</p>
-      <p class="small">{{ site.eu_disclaimer }}</p>
-      <p class="small">
-        <a href="{{ site.cordis_url }}">CORDIS project page</a> ·
-        <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> ·
-        Website last built {{ site.time | date: '%-d %B %Y' }}
-      </p>
-    </div>
-    {%- comment -%}
-      Universität Hamburg logo, official "Farbnegativ" (colour-negative) version
-      for dark backgrounds, converted from the university's EPS file with the
-      web red #e2001a. Shown at the official web size (213 × 68 px) with at
-      least 20 px clear space around it.
-    {%- endcomment %}
     <a class="footer-uhh" href="https://www.uni-hamburg.de/">
-      <img src="{{ '/assets/img/logo/uhh-logo-negativ.svg' | relative_url }}" alt="Universität Hamburg" width="210" height="68">
+      <img src="{{ '/assets/img/logo/uhh-logo-farbe.svg' | relative_url }}" alt="Universität Hamburg" width="175" height="56">
     </a>
+  </div>
+  <div class="funding">
+    <p>{{ site.funding_statement }}</p>
+    <p>{{ site.eu_disclaimer }}</p>
+    <p class="footer-links">
+      <a href="{{ '/about/' | relative_url }}">About the project</a> ·
+      <a href="{{ '/about/researcher/' | relative_url }}">The researcher</a> ·
+      <a href="{{ '/about/contact/' | relative_url }}">Contact</a> ·
+      <a href="{{ '/about/site/' | relative_url }}">About this site and use of AI</a> ·
+      <a href="{{ site.cordis_url }}">CORDIS</a> ·
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </p>
+    <p class="footer-links">
+      Built with Jekyll · <a href="https://github.com/{{ site.repository }}">Source on GitHub</a> ·
+      Typeface: Luciole © Laurent Bourcellier &amp; Jonathan Fabreguettes, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
+      Last built {{ site.time | date: '%-d %B %Y' }}
+    </p>
   </div>
 </footer>

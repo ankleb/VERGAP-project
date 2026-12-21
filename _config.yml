@@ -15,9 +15,9 @@ description: >-
   An MSCA Postdoctoral Fellowship project at the University of Hamburg (2026–2028)
   preparing the first critical edition and study of the Gaṇapāṭhavivṛti by Prakāśavarṣa.
 project_dates: 2026–2028
-# Small line above the big heading on the home page
-eyebrow: MSCA Postdoctoral Fellowship · University of Hamburg · 2026–2028
 author: Andrey Klebanov
+# The website's own source code (linked in the footer and on "About this site")
+repository: ankleb/VERGAP-project
 lang: en
 timezone: Europe/Berlin
 
@@ -48,8 +48,19 @@ eu_disclaimer: >-
   the European Research Executive Agency (REA). Neither the European Union nor the
   granting authority can be held responsible for them.
 
-# --- News / blog -------------------------------------------------------------
+# --- News and research notes -----------------------------------------------
+# News items are files in _posts/, research notes are files in _notes/.
 permalink: /news/:year/:title/
+collections:
+  notes:
+    output: true
+    permalink: /research/notes/:year/:title/
+
+# RSS feeds: /feed.xml for news, /research/notes/feed.xml for research notes
+feed:
+  collections:
+    notes:
+      path: "/research/notes/feed.xml"
 
 # --- Content -----------------------------------------------------------------
 include: ["_pages"]
@@ -67,6 +78,8 @@ defaults:
     values: { image: /assets/img/og-image.png }   # picture shown in link previews
   - scope: { path: "", type: posts }
     values: { layout: post }
+  - scope: { path: "", type: notes }
+    values: { layout: post }
   - scope: { path: "_pages" }
     values: { layout: page }
 
@@ -80,7 +93,7 @@ sass:
 # --- Plugins -----------------------------------------------------------------
 plugins:
   - jekyll/scholar     # citations and bibliographies from .bib files
-  - jekyll-feed        # /feed.xml (RSS) for the news section
+  - jekyll-feed        # RSS feeds for news and research notes
   - jekyll-sitemap     # /sitemap.xml for search engines
   - jekyll-seo-tag     # page titles and descriptions for search engines
 

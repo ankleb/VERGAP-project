@@ -1,36 +1,34 @@
 ---
 ---
 // =============================================================================
-// VERGAP website design
+// VERGAP website design ("book page")
 //
-// Paper and ink from the Kashmiri Śāradā manuscript, with a faded vermilion
-// accent. Typeface: Libertinus Serif (text) and Libertinus Sans (small labels).
+// White paper, black text, one blue-black ink colour. One typeface, Luciole,
+// served from assets/fonts/ (see assets/fonts/README.md).
 // To change a colour everywhere, change it once in the block below.
 // =============================================================================
 
+@font-face { font-family: Luciole; src: url("../fonts/Luciole-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: Luciole; src: url("../fonts/Luciole-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: Luciole; src: url("../fonts/Luciole-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: Luciole; src: url("../fonts/Luciole-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Noto Sans Sharada"; src: url("../fonts/NotoSansSharada-Regular-sharada.woff2") format("woff2"); font-display: swap; unicode-range: U+11180-111DF; }
+
 :root {
   // Colours
-  --ink:        #2b241d;   // header, footer, main text
-  --paper:      #fbf8f2;   // page background
-  --paper-tint: #efe4d2;   // coloured bands (home hero, page titles)
-  --card:       #ffffff;   // cards
-  --rule:       #e3d9c8;   // thin lines
-  --rule-dark:  #d8cdbb;   // card borders
-  --muted:      #5a4e40;   // secondary text
-  --red:        #a04b3b;   // links, labels (dark enough to read as text)
-  --red-fill:   #a8503f;   // red areas that are not text
-  --red-hover:  #6f3226;
-  --on-ink:     #f6f0e4;   // text on the dark header/footer
-  --on-ink-muted: #cbb89a;
-  --on-ink-rule:  #5a4e40;
+  --ink:   #141414;   // text
+  --blue:  #26304a;   // links, the Śāradā title, current menu item
+  --grey:  #5d5d5d;   // secondary text
+  --rule:  #cfcfcf;   // thin lines
+  --hover: #f1f2f5;   // background of a menu item under the mouse
+  --todo:  #8a5a00;   // TODO marks (only while the site is being written)
 
   // Type
-  --serif: 'Libertinus Serif', 'Gentium Book Plus', Georgia, 'Times New Roman', serif;
-  --sans:  'Libertinus Sans', 'Gill Sans', 'Segoe UI', system-ui, sans-serif;
+  --font: Luciole, Verdana, sans-serif;
 
   // Layout
-  --max: 72rem;            // widest content
-  --text: 42rem;           // comfortable reading width
+  --max: 70rem;       // widest content
+  --text: 44rem;      // comfortable reading width
 }
 
 // --- Basics ------------------------------------------------------------------
@@ -38,145 +36,141 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: var(--paper);
+  background: #fff;
   color: var(--ink);
-  font: 400 1.1875rem/1.6 var(--serif);   // 19px: Libertinus needs to be set a bit large
-  font-variant-numeric: oldstyle-nums;
+  font: 400 0.9375rem/1.65 var(--font);   // 15px: Luciole is large for its size
+  -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; }
-a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
-a:hover { color: var(--red-hover); }
-:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
-h1, h2, h3, h4 { line-height: 1.15; font-weight: 600; text-wrap: balance; margin: 0 0 0.5em; }
-h1 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); }
-h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
-h3 { font-size: 1.35rem; }
-.wrap { max-width: var(--max); margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
-.small, .meta { font-family: var(--sans); font-size: 0.875rem; color: var(--muted); }
+a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+h1, h2, h3 { font-weight: 400; line-height: 1.15; margin: 0 0 0.5em; }
+h1 { font-size: 2.1rem; letter-spacing: -0.01em; }
+h2 { font-size: 1.3rem; margin-top: 2em; }
+h3 { font-size: 1.05rem; font-weight: 700; margin-top: 1.6em; }
+.wrap { max-width: var(--max); margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+.meta, .crumb { font-size: 0.875rem; color: var(--grey); }
 .skip-link { position: absolute; left: -9999px; }
-.skip-link:focus { left: 1rem; top: 1rem; z-index: 100; background: var(--card); padding: 0.5rem 1rem; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 100; background: #fff; padding: 0.5rem 1rem; }
 
 // --- Header and menu ---------------------------------------------------------
-.site-header { background: var(--ink); color: var(--on-ink); }
-.header-inner {
+.site-header {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-  gap: 0.75rem 2rem; min-height: 5rem; padding-top: 0.75rem; padding-bottom: 0.75rem;
+  gap: 0.5rem 1.5rem; padding-top: 1rem; padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--ink);
 }
-.brand { display: flex; align-items: center; gap: 1rem; color: var(--on-ink); text-decoration: none; }
-.brand:hover { color: var(--on-ink); }
-.brand-logo { height: 2.9rem; width: auto; display: block; }
-.brand-rule { width: 1px; align-self: stretch; background: var(--on-ink-rule); }
-.brand-text { display: flex; flex-direction: column; line-height: 1.2; }
-.brand-name { font-weight: 700; font-size: 1.3rem; letter-spacing: 0.08em; }
-.brand-sub { font-style: italic; font-size: 0.95rem; color: var(--on-ink-muted); }
-
-.menu { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem; font-size: 1.125rem; }
-.menu a, .menu summary { color: var(--on-ink); text-decoration: none; cursor: pointer; }
-.menu a:hover, .menu summary:hover { color: var(--on-ink-muted); }
-.menu a[aria-current], .menu summary.current { text-decoration: underline; text-decoration-color: var(--red-fill); text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
-.has-children { position: relative; }
-.has-children summary { list-style: none; }
-.has-children summary::-webkit-details-marker { display: none; }
-.has-children summary::after { content: " ▾"; font-size: 0.8em; }
+// The rule under the header spans the content width, not the window
+.site-header.wrap { border-bottom: 0; background: linear-gradient(var(--ink), var(--ink)) bottom / calc(100% - 3rem) 1px no-repeat; }
+.brand { display: flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none; font-size: 1.05rem; }
+.brand img { height: 26px; width: auto; }
+.menu { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.25rem; }
+.menu > li { position: relative; }
+.menu > li > a, .menu summary {
+  display: block; padding: 0.5rem 0.55rem; color: var(--ink); text-decoration: none;
+  cursor: pointer; list-style: none;
+}
+.menu summary::-webkit-details-marker { display: none; }
+.menu .current, .menu details[open] > summary { color: var(--blue); text-decoration: underline; text-underline-offset: 0.35em; }
+.menu-about { margin-left: 0.9rem; padding-left: 0.9rem; border-left: 1px solid var(--rule); }
+.menu-about summary, .menu-about > a { color: var(--grey); }
 .submenu {
-  list-style: none; margin: 0.5rem 0 0; padding: 0.5rem 0; position: absolute; z-index: 10; min-width: 16rem;
-  background: var(--card); border: 1px solid var(--rule-dark); border-radius: 6px; box-shadow: 0 8px 24px rgba(43, 36, 29, 0.15);
+  list-style: none; margin: 0; padding: 0.4rem 0; position: absolute; top: 100%; left: 0; z-index: 10;
+  min-width: 17rem; background: #fff; border: 1px solid var(--ink);
 }
-.submenu a { display: block; padding: 0.35rem 1rem; color: var(--ink); }
-.submenu a:hover, .submenu a[aria-current] { color: var(--red); text-decoration: none; }
+.menu-about .submenu { left: auto; right: 0; }
+.submenu ul { list-style: none; margin: 0; padding: 0; }
+.submenu a { display: block; padding: 0.4rem 1rem; color: var(--ink); text-decoration: none; }
+.submenu ul a { padding-left: 2rem; font-size: 0.875rem; }
+.submenu a:hover, .submenu a:focus { background: var(--hover); color: var(--blue); }
+.submenu a[aria-current="page"] { color: var(--blue); text-decoration: underline; }
+.empty { color: var(--grey) !important; }
+.empty::after { content: " (planned)"; font-size: 0.8em; }
+.menu-toggle { display: none; }
+
+// --- Pages with section navigation -------------------------------------------
+main { min-height: 60vh; }
+.with-nav { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 3rem; padding-top: 2.2rem; padding-bottom: 3.5rem; }
+.section-nav { font-size: 0.875rem; border-right: 1px solid var(--rule); padding-right: 1.25rem; align-self: start; position: sticky; top: 1rem; }
+.section-nav p { margin: 0 0 0.5rem; color: var(--grey); }
+.section-nav ul { list-style: none; margin: 0; padding: 0; }
+.section-nav ul ul { padding-left: 1rem; font-size: 0.8125rem; }
+.section-nav a { display: block; padding: 0.25rem 0; color: var(--ink); text-decoration: none; }
+.section-nav a:hover { color: var(--blue); }
+.section-nav a[aria-current="page"] { color: var(--blue); text-decoration: underline; }
+.crumb { margin: 0 0 0.9rem; }
+.crumb a { color: var(--grey); }
+.page-desc { font-size: 1.05rem; font-style: italic; margin: 0 0 0.4rem; max-width: var(--text); }
+.page-body h1 { margin-bottom: 0.3rem; }
+.prose { max-width: var(--text); margin-top: 1.4rem; }
+.prose ul, .prose ol { padding-left: 1.25rem; }
+.prose li { margin: 0.25rem 0; }
+.prose code { font-size: 0.875em; background: var(--hover); padding: 0 0.25em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.875rem; margin: 0.75rem 0; }
+th { font-weight: 400; text-align: left; color: var(--grey); font-size: 0.8125rem; border-bottom: 1px solid var(--ink); padding: 0.4rem 0.75rem 0.4rem 0; }
+td { padding: 0.45rem 0.75rem 0.45rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
 
 // --- Home page ---------------------------------------------------------------
-.hero { background: var(--paper-tint); }
-.hero-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 2.5rem 3.5rem; padding-top: 4.5rem; padding-bottom: 4.5rem; }
-.hero-text { flex: 999 1 30rem; min-width: 0; }
-.hero-text h1 { font-size: clamp(2.4rem, 5vw, 3.5rem); line-height: 1.08; margin-bottom: 0.4em; }
-.hero-text h1 i { font-weight: 400; }
-.eyebrow { font-family: var(--sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); margin: 0 0 1rem; }
-.lede { font-size: 1.3rem; color: #4a3f33; max-width: 36rem; }
-.lede p { margin: 0; }
-.buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.75rem 0 0; }
-.button {
-  display: inline-flex; align-items: center; min-height: 2.9rem; padding: 0 1.4rem; border-radius: 6px;
-  font-family: var(--sans); font-weight: 700; font-size: 1rem; text-decoration: none;
-}
-.button-primary { background: var(--ink); color: var(--on-ink); }
-.button-primary:hover { background: #000; color: var(--on-ink); }
-.button-secondary { border: 1px solid var(--red); color: var(--red); }
-.button-secondary:hover { background: var(--red); color: var(--on-ink); }
+.home { max-width: 52rem; padding-top: 2.5rem; padding-bottom: 3.5rem; }
+.home-title { text-align: center; margin-bottom: 2rem; }
+.sharada { font-family: "Noto Sans Sharada", var(--font); font-size: 2.5rem; line-height: 1.3; color: var(--blue); margin: 0; }
+.home-title h1 { font-size: 2.25rem; margin: 0.6rem 0 0.4rem; }
+.home-sub { font-style: italic; font-size: 1rem; margin: 0 0 1rem; }
+.home-intro { margin: 0 auto; }
+.home-sections { list-style: none; margin: 2.2rem 0 0; padding: 0; border-top: 1px solid var(--ink); }
+.home-sections li { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1.25rem; padding: 0.9rem 0; border-bottom: 1px solid var(--rule); }
+.home-sections a { font-size: 1.05rem; }
+.home-sections p { margin: 0; color: var(--grey); }
+.home h2 a { color: var(--ink); text-decoration: none; }
 
-.card { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; }
-.text-card { flex: 1 1 22rem; min-width: 0; padding: 1.75rem; background: var(--paper); border-color: var(--rule-dark); }
-.text-card h2 { font-size: 1.4rem; margin-bottom: 0.15em; }
-.card-note { margin: 0 0 0.75rem; font-size: 1rem; color: var(--muted); }
-
-.home-section { padding-top: 4rem; }
-.home-section h2 a { color: inherit; text-decoration: none; }
-.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; }
-.section-card { display: flex; flex-direction: column; gap: 0.4rem; padding: 1.5rem; color: var(--ink); text-decoration: none; }
-.section-card:hover { border-color: var(--red-fill); color: var(--ink); }
-.section-card-title { font-size: 1.4rem; font-weight: 600; }
-.section-card-desc { color: #4a3f33; }
-.more { font-family: var(--sans); font-size: 0.9rem; font-weight: 700; color: var(--red); margin-top: 0.25rem; }
-.home-split { display: flex; flex-wrap: wrap; gap: 2.5rem 3.5rem; padding-bottom: 5rem; }
-.home-news { flex: 999 1 30rem; min-width: 0; }
-.home-output { flex: 1 1 18rem; min-width: 0; }
-
-// --- Edition / transcription links --------------------------------------------
-.text-links { list-style: none; margin: 0; padding: 0; }
-.text-links li { display: flex; flex-direction: column; gap: 0.1rem; padding: 0.8rem 0; border-top: 1px solid var(--rule); }
-.text-link-title { font-weight: 600; text-decoration: none; }
-.text-link-note { color: var(--muted); }
-.text-link-meta { display: flex; flex-wrap: wrap; gap: 0 1rem; font-family: var(--sans); font-size: 0.85rem; color: var(--muted); }
-.text-link-meta a { color: var(--muted); }
-
-// --- Inner pages ---------------------------------------------------------------
-.page-hero { background: var(--paper-tint); padding: 3.5rem 0 2.5rem; }
-.page-hero h1 { margin-bottom: 0.2em; }
-.page-hero .meta a { color: var(--red); }
-.page-desc { margin: 0; font-size: 1.3rem; color: #4a3f33; }
-.page-body { padding-top: 2.5rem; padding-bottom: 5rem; }
-.prose { max-width: var(--text); }
-.prose h2 { margin-top: 2.2rem; }
-.prose li { margin: 0.25rem 0; }
-.prose blockquote { margin: 1.5rem 0; padding-left: 1.25rem; border-left: 2px solid var(--red-fill); color: #4a3f33; }
-.prose code { font-size: 0.85em; background: var(--paper-tint); padding: 0.1em 0.3em; border-radius: 3px; }
-
-// --- News -------------------------------------------------------------------
+// --- Lists of news and research notes ----------------------------------------
 .post-list { list-style: none; margin: 0; padding: 0; }
-.post-list li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; padding: 0.85rem 0; border-top: 1px solid var(--rule); align-items: baseline; }
-.post-date { font-family: var(--sans); font-size: 0.875rem; color: var(--muted); }
-.post-desc { margin: 0.15rem 0 0; color: var(--muted); font-size: 1.05rem; }
-.label { font-family: var(--sans); font-size: 0.75rem; color: var(--red); border: 1px solid #d8b0a7; border-radius: 4px; padding: 0.05rem 0.45rem; margin-left: 0.35rem; white-space: nowrap; }
+.post-list li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1.25rem; padding: 0.4rem 0; }
+.post-date { color: var(--grey); font-size: 0.875rem; padding-top: 0.1rem; }
+.post-desc { display: block; color: var(--grey); }
 
-// --- Bibliography --------------------------------------------------------------
-ol.bibliography { list-style: none; margin: 0; padding: 0; }
-ol.bibliography li { margin: 0 0 1rem; padding-left: 1.5rem; text-indent: -1.5rem; }
-.bib-links { text-indent: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; align-items: baseline; font-family: var(--sans); font-size: 0.85rem; }
-.bib-links pre { white-space: pre-wrap; font-size: 0.8rem; background: var(--paper-tint); padding: 0.6rem; border-radius: 4px; }
-.bib-links summary { cursor: pointer; color: var(--muted); }
+// --- Edition and transcription links (_includes/text-links.html) -------------
+.prose .text-links, .text-links { list-style: none; margin: 1rem 0; padding: 0; border-top: 1px solid var(--ink); }
+.text-links li { padding: 0.7rem 0; border-bottom: 1px solid var(--rule); }
+.text-link-title { display: block; font-size: 1.05rem; }
+span.text-link-title { color: var(--ink); }
+.text-link-note { display: block; }
+.text-link-meta { display: block; font-size: 0.8125rem; color: var(--grey); }
+.text-link-meta span:not(:empty)::after { content: " · "; }
 
-// --- Footer -------------------------------------------------------------------
-.site-footer { background: var(--ink); color: var(--on-ink-muted); font-size: 1rem; }
-.site-footer a { color: var(--on-ink); }
-.footer-inner { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1.5rem 2.5rem; padding-top: 2.75rem; padding-bottom: 3.5rem; }
-.funding { flex: 999 1 26rem; min-width: 0; }
-.funding p { margin: 0 0 0.5rem; }
-.funding-statement { color: var(--on-ink); }
-.site-footer .small { color: var(--on-ink-muted); }
-.footer-logo { flex: 0 0 auto; width: 9.5rem; height: 3.75rem; }
-.footer-eu { flex: 0 0 auto; display: block; }
-.footer-eu img { display: block; height: 56px; width: auto; }
-.footer-uhh { flex: 0 0 auto; display: block; padding: 5px 0 20px; }   // UHH clear space: 25 px top, 20 px sides/bottom
-.footer-uhh img { display: block; height: 68px; width: auto; }
-.placeholder { border: 1px dashed #6e6252; display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--sans); font-size: 0.75rem; }
+// --- Bibliographies (_layouts/bib.html) --------------------------------------
+.bibliography { list-style: none; padding: 0; margin: 0.5rem 0; }
+.bib-entry { padding: 0.5rem 0; border-bottom: 1px solid var(--rule); }
+.bib-links { font-size: 0.8125rem; display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: baseline; }
+.bib-links summary { cursor: pointer; color: var(--blue); }
+.bib-links pre { white-space: pre-wrap; font-size: 0.75rem; background: var(--hover); padding: 0.5rem; }
 
-// --- Small screens ---------------------------------------------------------------
-@media (max-width: 40rem) {
-  body { font-size: 1.125rem; }
-  .menu { font-size: 1.05rem; gap: 0.25rem 1.25rem; }
-  .hero-inner { padding-top: 3rem; padding-bottom: 3rem; }
-  .post-list li { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .submenu { position: static; box-shadow: none; }
+// --- Footer ------------------------------------------------------------------
+.site-footer {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.5rem 2rem; align-items: start;
+  padding-top: 1.5rem; padding-bottom: 3rem; font-size: 0.8125rem; color: var(--grey);
+  background: linear-gradient(var(--ink), var(--ink)) top / calc(100% - 3rem) 1px no-repeat;
 }
+.footer-logos { display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; }
+.footer-eu { display: block; background: #039; padding: 0.5rem 0.6rem; }
+.footer-eu img, .footer-uhh img { display: block; height: 56px; width: auto; }
+.funding p { margin: 0 0 0.5rem; }
+.footer-links a { color: var(--grey); }
 
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+// --- Small screens -----------------------------------------------------------
+@media (max-width: 760px) {
+  .menu-toggle { display: block; }
+  .menu-toggle summary { list-style: none; cursor: pointer; border: 1px solid var(--ink); padding: 0.3rem 0.8rem; }
+  .menu-toggle summary::-webkit-details-marker { display: none; }
+  .site-header nav { display: none; width: 100%; }
+  .menu-toggle[open] ~ nav { display: block; }
+  .menu { flex-direction: column; align-items: stretch; }
+  .menu-about { margin: 0; padding: 0; border: 0; }
+  .menu > li > a, .menu summary { padding: 0.6rem 0; }
+  .submenu { position: static; border: 0; border-left: 1px solid var(--rule); margin-left: 0.5rem; min-width: 0; }
+  .with-nav { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-top: 1.5rem; }
+  .section-nav { position: static; border: 0; border-bottom: 1px solid var(--rule); padding: 0 0 0.75rem; }
+  .home-sections li, .post-list li { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+  h1, .home-title h1 { font-size: 1.75rem; }
+  .sharada { font-size: 2rem; }
+  .site-footer { grid-template-columns: minmax(0, 1fr); }
+}

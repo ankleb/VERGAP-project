@@ -1,43 +1,45 @@
 {%- comment -%}
   Site header: logo (gaṇa traced from the Śāradā manuscript), project name,
-  and the menu. Menu items come from _data/menu.yml.
+  and the menu. Menu items come from _data/menu.yml (up to three levels).
+  The drop-downs work without JavaScript (<details>); assets/js/site.js only
+  makes sure one is open at a time.
 {%- endcomment -%}
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}">
-      <img class="brand-logo" src="{{ '/assets/img/logo/gana-paper.svg' | relative_url }}" alt="" width="90" height="46">
-      <span class="brand-rule" aria-hidden="true"></span>
-      <span class="brand-text">
-        <span class="brand-name">{{ site.title }}</span>
-        <span class="brand-sub">{{ site.subtitle }}</span>
-      </span>
-    </a>
-    <nav aria-label="Main menu">
-      <ul class="menu">
-        {%- for item in site.data.menu %}
-          {%- if item.url contains '://' -%}{%- assign href = item.url -%}{%- else -%}{%- assign href = item.url | relative_url -%}{%- endif -%}
-          {%- assign here = false -%}
-          {%- if page.url == item.url -%}{%- assign here = true -%}{%- endif -%}
-          {%- if item.url != '/' and page.url contains item.url -%}{%- assign here = true -%}{%- endif -%}
-          {%- if item.url == '/news/' and page.collection == 'posts' -%}{%- assign here = true -%}{%- endif -%}
-          {%- if item.children %}
-        <li class="has-children">
-          <details>
-            <summary{% if here %} class="current"{% endif %}>{{ item.title }}</summary>
-            <ul class="submenu">
-              <li><a href="{{ href }}"{% if page.url == item.url %} aria-current="page"{% endif %}>Overview</a></li>
-              {%- for child in item.children %}
-              {%- if child.url contains '://' -%}{%- assign chref = child.url -%}{%- else -%}{%- assign chref = child.url | relative_url -%}{%- endif %}
-              <li><a href="{{ chref }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
-              {%- endfor %}
-            </ul>
-          </details>
-        </li>
-          {%- else %}
-        <li><a href="{{ href }}"{% if here %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
-          {%- endif %}
-        {%- endfor %}
-      </ul>
-    </nav>
-  </div>
+<header class="site-header wrap">
+  <a class="brand" href="{{ '/' | relative_url }}">
+    <img src="{{ '/assets/img/logo/gana-ink.svg' | relative_url }}" alt="" width="52" height="27">
+    <span>{{ site.title }}</span>
+  </a>
+  <details class="menu-toggle">
+    <summary>Menu</summary>
+  </details>
+  <nav aria-label="Main menu">
+    <ul class="menu">
+      {%- for item in site.data.menu %}
+      {%- assign here = false -%}
+      {%- if current_section and current_section.url == item.url -%}{%- assign here = true -%}{%- endif %}
+      <li class="{% if item.about %}menu-about{% endif %}">
+        {%- if item.children and item.children.size > 1 %}
+        <details>
+          <summary{% if here %} class="current"{% endif %}>{{ item.title }}</summary>
+          <ul class="submenu">
+            {%- for child in item.children %}
+            <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}{% if child.empty %} class="empty"{% endif %}>{{ child.title }}</a>
+              {%- if child.children %}
+              <ul>
+                {%- for g in child.children %}
+                <li><a href="{{ g.url | relative_url }}"{% if page.url == g.url %} aria-current="page"{% endif %}{% if g.empty %} class="empty"{% endif %}>{{ g.title }}</a></li>
+                {%- endfor %}
+              </ul>
+              {%- endif %}
+            </li>
+            {%- endfor %}
+          </ul>
+        </details>
+        {%- else %}
+        <a href="{{ item.url | relative_url }}"{% if here %} class="current"{% endif %}>{{ item.title }}</a>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </nav>
 </header>
