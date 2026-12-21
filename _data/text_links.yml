@@ -25,8 +25,3 @@ witnesses:
     url: https://ankleb.github.io/VERGAP/witnesses/kurukshetra_235.xml?facs=3
     source_file: witnesses/kurukshetra_235.xml
     note: "TODO: shelfmark, library, short description."
-  - title: Wai manuscript
-    siglum: W
-    url: https://ankleb.github.io/VERGAP/witnesses/wai_9312.xml?corresp=W&corresp=GPV_1.1
-    source_file: witnesses/wai_9312.xml
-    note: "TODO: shelfmark, library, short description."
