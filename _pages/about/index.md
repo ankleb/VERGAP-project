@@ -16,7 +16,7 @@ The project VERGAP undertakes the first critical edition and analysis of the <i>
 - Programme: Horizon Europe, [Marie Skłodowska-Curie Actions](https://marie-sklodowska-curie-actions.ec.europa.eu/), Postdoctoral Fellowships
 - Grant agreement: No. {{ site.grant_number }}
 - Duration: {{ site.project_dates }}
-- Host institution: <span lang="de">Universität Hamburg, Abteilung für Kultur und Geschichte Indiens und Tibets</span> (TODO: link to the department's web page)
+- Host institution: [<span lang="de">Universität Hamburg, Abteilung für Kultur und Geschichte Indiens und Tibets</span>](https://www.aai.uni-hamburg.de/indtib.html)
 - [Project record on CORDIS]({{ site.cordis_url }})
 - [Press release, Universität Hamburg (June 2026)](https://www.uni-hamburg.de/en/newsroom/presse/2026/pm24.html)
 

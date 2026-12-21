@@ -160,9 +160,12 @@ bundle exec jekyll serve
 
 and open <http://localhost:4000/VERGAP-project/>.
 
+## Licence
+
+The website content is CC BY 4.0 (as announced in the MSCA proposal), stated on
+"About this site" and in the footer.
+
 ## Open decisions
 
-- Licence for the website text (the proposal commits to CC BY).
-- Link to the department page on the About page.
 - Custom domain (if any): change `url` and `baseurl` in `_config.yml` and the
   `--baseurl` in the workflow.

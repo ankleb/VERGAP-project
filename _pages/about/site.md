@@ -15,6 +15,6 @@ The fonts are served from this site itself, so no visitor data is sent to font s
 
 ## Licence and credits
 
-TODO: Licence for the content of this site (the project proposal commits to CC BY).
+The content of this website is licensed under a [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), unless stated otherwise. You may share and adapt it for any purpose, provided you give appropriate credit. This does not apply to the EU emblem and the Universität Hamburg logo, which remain subject to their owners' terms, or to the fonts, which have their own licences (below).
 
 Typeface: Luciole © Laurent Bourcellier & Jonathan Fabreguettes, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Śāradā title: Noto Sans Sharada, SIL Open Font License.
