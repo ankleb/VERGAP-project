@@ -1,13 +1,13 @@
 # Introductory verses found in some manuscripts of the Laghuṭīkā (PhD thesis, section 5.2).
 # Numbering follows the thesis. Verses 2 and 3 are left out here (see the page text).
 # Same fields as anthologies.yml. Manuscript details: Klebanov 2016, pp. 178f.
-# TODO: Sanskrit text (IAST) and variants still to be added from the .tex of section 5.2.
 
 - n: 1
   metre: anuṣṭubh
   phd: "179f."
   text:
-    - "TODO: Sanskrit text"
+    - "guṇagarvitagīrvāṇagaṇagauravagocaraḥ |"
+    - "bhūyādbhavo jagatpātuṃ prabhaviṣṇurvibhūtaye ||"
   translation: |-
     [May he, who is] the object of veneration for the multitude of Speech-Arrowed Gods [even though they are] proud of their [own] virtues, Bhava, the Origin [of the Universe],<sup>1</sup> who has the absolute power to protect the world, [bestow] <i>vibhūti</i>s.<sup>2, 3</sup>
   notes:
@@ -18,20 +18,29 @@
 - n: 4
   phd: "181"
   text:
-    - "TODO: Sanskrit text"
+    - "vyākhyānamanekavidhaṃ liṅgamabodhasya dhūma iva vahneḥ |"
+    - "maulaṃ mārgamajānanspṛśatyanekānpatho muhyan ||"
   translation: |-
     A non-uniform explanation is a clear sign of an ignorant person (or: of ignorance), just as smoke is a clear sign of fire. Someone who doesn't know where the main road goes, perplexed, tries out many different paths.
 
 - n: 5
   phd: "181"
   text:
-    - "TODO: Sanskrit text"
+    - "kṣodiṣṭhaprakṛtīnāmalaṅghanīyaṃ na vidyate jagati |"
+    - "mahatāmityupari padaṃ vidadhāti samuddhataḥ pāṃśuḥ ||"
   translation: |-
     There is nothing in this world that would be impassable for those of the most minute nature. In this way (<i>iti</i>) the dust, whirled up, takes its place above the great ones.
+  variants:
+    - "c <i>mahatāmity°</i> Jai<sup>ins</sup> Jo<sub>1</sub><sup>ins</sup> Pa<sub>1</sub><sup>ins</sup> ] <i>mahatāmety°</i> Mü"
+    - "d <i>pāṃśuḥ</i> Jai<sup>ins</sup> Jo<sub>1</sub><sup>ins</sup> Pa<sub>1</sub><sup>ins</sup> ] <i>vāyuḥ</i> Mü"
 
 - n: 6
   phd: "182"
   text:
-    - "TODO: Sanskrit text"
+    - "lumpanguṇaṃ guṇavato durjana eva prakāśayatyadhikam |"
+    - "sūtrārthapratipattirbhavatitarāṃ pratyudāharaṇāt ||"
   translation: |-
     A villain discrediting a virtue of a noble person [on the contrary] makes it only more visible. The understanding of a <i>sūtra</i> becomes better by means of a counterexample.
+  variants:
+    - "before a: <i>kiṃtu</i> Mü Jai<sup>ins</sup> Jo<sub>1</sub><sup>ins</sup> Pa<sub>1</sub><sup>ins</sup> ] om. Ed Jo<sub>1</sub> Jai Pa<sub>1</sub>"
+    - "d <i>°ṇā°</i> Jo<sub>1</sub><sup>pc</sup> (added in the line margin) ] om. Jo<sub>1</sub><sup>ac</sup>"
