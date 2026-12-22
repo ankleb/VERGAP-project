@@ -6,7 +6,7 @@ last_updated: 2026-12-22
 references: true
 ---
 
-{% nocite klebanov2016 sternbach1978 sternbach1980 raghavan1998 haksar2007 ingalls1965 vasudeva2005 malaviya1974 %}
+{% nocite peterson1886 krishnamacharya1991 kosambi1957 klebanov2016 sternbach1978 sternbach1980 raghavan1998 haksar2007 ingalls1965 vasudeva2005 malaviya1974 %}
 
 Sternbach (1980, vol. ii, pp. 62f.) records a relatively high number of verses, that is 32, attributed to the poet(s) called Prakāśavarṣa in different anthologies.[^kumaradasa] This number should, however, be reduced to 29: firstly, on account of a really minor variant in the first *pāda*, Sternbach lists a single verse three times (under nos. [1](#v1), [6](#v6) and [31](#v31)); secondly, verse [no. 3](#v3) is not written by Prakāśavarṣa.
 
@@ -22,7 +22,13 @@ Each verse is followed by:
 
 Verse 3, by Bhallaṭa, is reproduced for the sake of completeness and set in grey.
 
-TODO: add a list of the abbreviations of the anthologies (VS, JS, SRHt, SMS, ŚP, SR, SkV and others).
+The main anthologies are cited by these abbreviations:
+
+- **VS**: Vallabhadeva's *Subhāṣitāvalī*, ed. [Peterson and Durgāprasāda 1886](#peterson1886)
+- **JS**: Jalhaṇa's *Sūktimuktāvalī*, ed. [Krishnamacharya 1991](#krishnamacharya1991)
+- **SkV**: Vidyākara's *Subhāṣitaratnakoṣa*, ed. [Kosambi and Gokhale 1957](#kosambi1957)
+
+TODO: add the other abbreviations (SRHt, SMS, ŚP, SR and others).
 
 [^kumaradasa]: For the sake of comparison, note that e.g. for Kumāradāsa, the celebrated author of an old *mahākāvya*, the *Jānakīharaṇa*, Sternbach (1978, pp. 208ff.) records only 42 verses, quoted in this case, however, not only in the anthologies, but also in the poetological literature.
 [^isaacson]: My initial approximations at meanings were substantially improved by Prof. Isaacson, to whom I would like to express my gratitude again on this occasion.
