@@ -22,13 +22,9 @@ Each verse is followed by:
 
 Verse 3, by Bhallaṭa, is reproduced for the sake of completeness and set in grey.
 
-The main anthologies are cited by these abbreviations:
+The anthologies are quoted from these editions: the *Subhāṣitāvalī* of Vallabhadeva ([Peterson and Durgāprasāda 1886](#peterson1886)), the *Sūktimuktāvalī* of Jalhaṇa ([Krishnamacharya 1991](#krishnamacharya1991)) and the *Subhāṣitaratnakoṣa* of Vidyākara ([Kosambi and Gokhale 1957](#kosambi1957)).
 
-- **VS**: Vallabhadeva's *Subhāṣitāvalī*, ed. [Peterson and Durgāprasāda 1886](#peterson1886)
-- **JS**: Jalhaṇa's *Sūktimuktāvalī*, ed. [Krishnamacharya 1991](#krishnamacharya1991)
-- **SkV**: Vidyākara's *Subhāṣitaratnakoṣa*, ed. [Kosambi and Gokhale 1957](#kosambi1957)
-
-TODO: add the other abbreviations (SRHt, SMS, ŚP, SR and others).
+TODO: editions of the other anthologies.
 
 [^kumaradasa]: For the sake of comparison, note that e.g. for Kumāradāsa, the celebrated author of an old *mahākāvya*, the *Jānakīharaṇa*, Sternbach (1978, pp. 208ff.) records only 42 verses, quoted in this case, however, not only in the anthologies, but also in the poetological literature.
 [^isaacson]: My initial approximations at meanings were substantially improved by Prof. Isaacson, to whom I would like to express my gratitude again on this occasion.
