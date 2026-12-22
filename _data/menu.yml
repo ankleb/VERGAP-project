@@ -12,7 +12,7 @@
 
 - title: Prakāśavarṣa
   url: /prakasavarsa/
-  description: The author, his identity, the <i>Laghuṭīkā</i>, and his verses in the anthologies.
+  description: The author, his identity, the <i>Laghuṭīkā</i>, and the verses attributed to him.
   children:
     - title: Introduction to the author
       url: /prakasavarsa/
@@ -20,8 +20,13 @@
       url: /prakasavarsa/identity/
     - title: The <i>Laghuṭīkā</i>
       url: /prakasavarsa/laghutika/
-    - title: Verses in the anthologies
+    - title: Verses attributed to Prakāśavarṣa
       url: /prakasavarsa/verses/
+      children:
+        - title: In manuscripts of the <i>Laghuṭīkā</i>
+          url: /prakasavarsa/verses/laghutika/
+        - title: In the anthologies
+          url: /prakasavarsa/verses/anthologies/
 
 - title: Gaṇapāṭhavivṛti
   url: /gpv/

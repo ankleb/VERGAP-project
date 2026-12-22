@@ -1,0 +1,49 @@
+{%- comment -%}
+  One verse with translation, notes and sources.
+  Use: {% include verse.html verse=v %}  (v is one entry of a file in _data/verses/)
+{%- endcomment -%}
+{%- assign v = include.verse -%}
+<article class="verse{% if v.not_by %} verse-not-by{% endif %}" id="v{{ v.n }}">
+  <p class="verse-head"><a class="verse-no" href="#v{{ v.n }}">{{ v.n }}</a>
+    {%- if v.metre %} <span class="verse-metre">{{ v.metre }}</span>{% endif %}
+    {%- if v.not_by %} <span class="verse-flag">Not by Prakāśavarṣa: by {{ v.not_by }}</span>{% endif %}</p>
+  {%- if v.same_as %}
+  <p class="verse-same">Same verse as <a href="#v{{ v.same_as }}">no. {{ v.same_as }}</a>. Sternbach lists it separately because of a minor variant in the first <i>pāda</i>.</p>
+  {%- else %}
+  <p class="verse-text" lang="sa-Latn">
+    {%- for line in v.text %}{{ line }}{% if forloop.last %} {{ v.n }} ||{% else %}<br>{% endif %}{% endfor -%}
+  </p>
+  {%- if v.translation %}
+  <p class="verse-trl">{{ v.translation }}</p>
+  {%- endif %}
+  {%- if v.notes %}
+  <ol class="verse-notes">
+    {%- for n in v.notes %}
+    <li>{{ n }}</li>
+    {%- endfor %}
+  </ol>
+  {%- endif %}
+  <dl class="verse-app">
+    {%- if v.witnesses %}
+    <dt>Manuscripts</dt>
+    <dd>{{ v.witnesses }}</dd>
+    {%- endif %}
+    {%- if v.variants %}
+    <dt>Variants</dt>
+    <dd>{% for x in v.variants %}<span class="variant">{{ x }}</span>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</dd>
+    {%- endif %}
+    {%- if v.sources %}
+    <dt>Sources</dt>
+    <dd>{{ v.sources }}</dd>
+    {%- endif %}
+    {%- if v.sternbach %}
+    <dt>Sternbach</dt>
+    <dd>{{ v.sternbach }}</dd>
+    {%- endif %}
+    {%- for p in v.parallels %}
+    <dt>{% if forloop.first %}Parallels{% endif %}</dt>
+    <dd><i>{{ p.source }}</i>: <span lang="sa-Latn">{{ p.text }}</span></dd>
+    {%- endfor %}
+  </dl>
+  {%- endif %}
+</article>

@@ -8,6 +8,8 @@ references: true
 
 TODO: Introduction to Prakāśavarṣa: who he was, his date, and his Kashmiri context. Chapters of the PhD thesis can be reworked here.
 
+TODO: add verse 2 of the introductory verses in the *Laghuṭīkā* manuscripts (thesis, section 5.2), in which Prakāśavarṣa names his teacher Narasiṃha Bhaṭṭa of Gauḍa.
+
 Cite works from `_bibliography/references.bib` like this:
 `{% raw %}{% cite key %}{% endraw %}` or with a page number
 `{% raw %}{% cite key -l 45 %}{% endraw %}`.

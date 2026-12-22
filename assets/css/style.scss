@@ -174,3 +174,26 @@ span.text-link-title { color: var(--ink); }
   .sharada { font-size: 2rem; }
   .site-footer { grid-template-columns: minmax(0, 1fr); }
 }
+
+// --- Verses (Prakāśavarṣa) ----------------------------------------------------
+.verse-list { margin-top: 2rem; border-top: 1px solid var(--ink); }
+.verse { padding: 1.4rem 0 1.2rem; border-bottom: 1px solid var(--rule); max-width: var(--text); scroll-margin-top: 1rem; }
+.verse-head { margin: 0 0 0.5rem; font-size: 0.875rem; color: var(--grey); }
+.verse-no { font-size: 1.05rem; color: var(--ink); text-decoration: none; margin-right: 0.6rem; }
+.verse-metre { font-style: italic; }
+.verse-flag { margin-left: 0.6rem; }
+.verse-text { margin: 0 0 0.8rem 1.2rem; font-size: 1.05rem; line-height: 1.6; }
+.verse-trl { margin: 0 0 0.6rem; }
+.verse-notes { margin: 0 0 0.6rem; padding-left: 1.4rem; font-size: 0.875rem; }
+.verse-notes li { margin-bottom: 0.3rem; }
+.verse-app { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.25rem 0.8rem; margin: 0; font-size: 0.8125rem; color: var(--grey); }
+.verse-app dt { margin: 0; }
+.verse-app dd { margin: 0; overflow-wrap: anywhere; }
+.verse-same { margin: 0; color: var(--grey); }
+.verse-not-by .verse-text, .verse-not-by .verse-trl { color: var(--grey); }
+.verse sup { font-size: 0.7em; line-height: 0; }
+@media (max-width: 760px) {
+  .verse-app { grid-template-columns: 1fr; }
+  .verse-app dt { margin-top: 0.3rem; font-weight: 700; }
+  .verse-text { margin-left: 0; }
+}

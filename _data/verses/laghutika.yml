@@ -1,0 +1,37 @@
+# Introductory verses found in some manuscripts of the Laghuṭīkā (PhD thesis, section 5.2).
+# Numbering follows the thesis. Verses 2 and 3 are left out here (see the page text).
+# Same fields as anthologies.yml, plus "witnesses" (which manuscripts have the verse).
+# TODO: Sanskrit text (IAST) and variants still to be added from the .tex of section 5.2.
+
+- n: 1
+  metre: anuṣṭubh
+  text:
+    - "TODO: Sanskrit text"
+  translation: |-
+    [May he, who is] the object of veneration for the multitude of Speech-Arrowed Gods [even though they are] proud of their [own] virtues, Bhava, the Origin [of the Universe],<sup>1</sup> who has the absolute power to protect the world, [bestow] <i>vibhūti</i>s.<sup>2, 3</sup>
+  notes:
+    - This is according to Kṣīra's gloss on <i>Amarakośa</i> 1.36.
+    - "<i>vibhūti-</i> has a range of meanings: wealth, success, supernatural powers."
+    - Pādas c–d have an example of chiasmus.
+  witnesses: Found only in Jo<sub>1</sub> Jai Pa<sub>1</sub>.
+
+- n: 4
+  text:
+    - "TODO: Sanskrit text"
+  translation: |-
+    A non-uniform explanation is a clear sign of an ignorant person (or: of ignorance), just as smoke is a clear sign of fire. Someone who doesn't know where the main road goes, perplexed, tries out many different paths.
+  witnesses: Verse 2 in Bo<sub>1</sub> Mü; verse 3 in Jai Jo<sub>1</sub> Pa<sub>1</sub> and in Jai<sup>ins</sup> Jo<sub>1</sub><sup>ins</sup> Pa<sub>1</sub><sup>ins</sup>.
+
+- n: 5
+  text:
+    - "TODO: Sanskrit text"
+  translation: |-
+    There is nothing in this world that would be impassable for those of the most minute nature. In this way (<i>iti</i>) the dust, whirled up, takes its place above the great ones.
+  witnesses: Verse 3 in Bo<sub>1</sub> Mü; verse 4 in Jai<sup>ins</sup> Jo<sub>1</sub><sup>ins</sup> Pa<sub>1</sub><sup>ins</sup>. Not found in Jai Jo<sub>1</sub> Pa<sub>1</sub>.
+
+- n: 6
+  text:
+    - "TODO: Sanskrit text"
+  translation: |-
+    A villain discrediting a virtue of a noble person [on the contrary] makes it only more visible. The understanding of a <i>sūtra</i> becomes better by means of a counterexample.
+  witnesses: Verse 4 in Mü and in Jai Jo<sub>1</sub> Pa<sub>1</sub>; verse 5 in Jai<sup>ins</sup> Jo<sub>1</sub><sup>ins</sup> Pa<sub>1</sub><sup>ins</sup>. Omitted in Bo<sub>1</sub>.

@@ -1,0 +1,435 @@
+# Verses attributed to Prakāśavarṣa in the anthologies.
+# Numbering and order follow Sternbach 1980, vol. ii, pp. 62f.
+# Converted from the dissertation chapter (section 5.1.3). Formatting: <i>…</i> for italics.
+# Fields: n (number), metre, text (one line per half-verse), translation, notes, variants, sources, sternbach,
+#   parallels, not_by (verse by another author), same_as (duplicate entry in Sternbach).
+
+- n: 1
+  metre: āryā
+  text:
+    - "alpenaiva guṇena hi kaścilloke prasiddhimupayāti |"
+    - "ekena kareṇa gajaḥ karī na sūryaḥ sahasreṇa ||"
+  translation: |-
+    In fact, some people may become renowned in the world only due to just a little bit of virtue. It is the elephant with his single <i>kara-</i> (trunk) and not the sun with its thousand of <i>kara-</i>s (rays), who is called <i>karī</i> (one, endowed with <i>kara-</i>).<sup>1</sup>
+  notes:
+    - |-
+      The reading “<i>ekena</i>” of SRHt makes the <i>upameyabhāga-</i> of the comparison tighter.
+  variants:
+    - "a <i>alpenaiva</i> VS, SRRU ] <i>ekenaiva</i> SRHr; <i>svalpena</i> JS"
+  sources: |-
+    Subhāṣitāvalī [VS] 3119: prakāśavarṣasya, <i>daivam</i>; Sūktiratnāhara [SRHr] 163.140 (p. 199): prakāśavarṣasya, <i>sāmānyanītipaddhatiḥ</i>; Sūktimuktāvalī [JS] 121.3: prakāśavarṣasya, <i>guṇapaddhatiḥ</i>
+  sternbach: |-
+    (1 alpena): VS 3119, SRRU 893 an., SMS <del>3919</del> [should be 3209]; (6 ekena): SRHt 199.140, SMS 7687; (31 svalpena): JS 429.3 (121.3 ?).
+
+- n: 2
+  metre: vasantatilakā
+  text:
+    - "ādāyi vāri yata eva jahāti bhūyastatraiva yaḥ sa jaladaḥ prathamo jaḍānām |"
+    - "vāntaṃ pratīpsati tadeva tadeva yastu srotaḥpatiḥ sa nirapatrapasārthavāhaḥ ||"
+  translation: |-
+    A water-giving cloud, who pours the water back exactly there from where it took it, is the foremost among the stupid ones (the watery beings), but this ocean, Lord of Rivers, who intensively longs for that and only that what he has rejected (vomited), is the foremost among the shameless ones.
+  variants:
+    - "a <i>ādāyi</i> VS ] <i>ādāya</i> SMS"
+  sources: |-
+    Subhāṣitāvalī [VS] 981: prakāśavarṣasya, <i>saṃkīrṇavastupaddhatiḥ</i>
+  sternbach: VS 981, SMS 4703
+
+- n: 3
+  metre: śārdūlavikrīḍitā
+  not_by: Bhallaṭa
+  text:
+    - "āmrāḥ kiṃ phalabhāranamraśiraso ramyāḥ kimūṣmacchidaḥ"
+    - "sacchāyāḥ kadalīdrumāḥ surabhayaḥ kiṃ puṣpitāścampakāḥ |"
+    - "etāstā niravagrahograkarabhollīḍhāvarūḍhāḥ puraḥ"
+    - "śamyo bhrāmyasi mūḍha nirmaruti kiṃ mithyaiva martuṃ marau ||"
+  translation: |-
+    <i>S. Vasudeva, “Three Satires”, CSL 2005, p. 57</i>: Are there mango trees, bowing their heads with burdens of fruits? Are there fragrant, shady plantains to dispel the heat? Are there blossoming <i>chámpaka</i> trees? Here there are <i>shami</i> hardwoods, straggly for being chewed by fierce wild camels. Fool! Why, in vain, are you straying to your death in this windless desert?
+  variants:
+    - "c <i>°āvarūḍhāḥ</i> Sūktimuktāvalī, Subhāṣitāvalī ] <i>ārdharūḍhāḥ</i> Bhallaṭa"
+  sources: |-
+    Sūktimuktāvalī [JS] 35.7: prakāśavarṣasya, marupaddhatiḥ; Subhāṣitāvalī 950: bhallaṭasya, maruḥ Bhallaṭaśataka 54 (acc. to “Three Satires” in CSL p. 56.)
+  sternbach: (3) JS 120.7, VS 950 (a. Bhallata), SMS 5058 = Bhallatasataka 57
+
+- n: 4
+  metre: vasantatilakā
+  text:
+    - "ucchṛṅkhalena nirapekṣatayonmadena yenākulīkṛtamidaṃ kariṇā babhūva |"
+    - "dattvā padaṃ śirasi hastipakārbhakeṇa mandaḥ kathaṃ gamita eṣa vaśaṃ prasahya ||"
+  translation: |-
+    How is it that this very elephant who pulled himself free from his fetters and in his intoxication threw everything in disorder with no regard for anything at all, now idle was forcibly subdued by a mahout-boy who stepped on his head?
+  sources: |-
+    Subhāṣitāvalī [VS] 0624: prakāśavarṣasya, <i>gajāḥ</i>
+  sternbach: (4) VS 624, SMS 6364
+
+- n: 5
+  metre: āryā
+  text:
+    - "upakṛtireva khalānāṃ doṣasya garīyaso bhavati hetuḥ |"
+    - "anukūlācaraṇena hi kupyanti vyādhayo'tyartham ||"
+  translation: |-
+    It is exactly a favour to the rogues that becomes a cause for the worst disaster. In fact, diseases excessively increase by a conduct conformable [to their cause].
+  variants:
+    - "b <i>doṣasya garīyaso bhavati hetuḥ</i> VS ] <i>doṣasya garīyaso hetuḥ</i> SRHt"
+  sources: |-
+    Subhāṣitāvalī [VS] 417: prakāśavarṣasya, <i>durjanāḥ</i>; Sūktiratnahāra [SRHt] 32.58: (p. 44 in TSS 141)): capphaladevasya, <i>durjanapaddhatiḥ</i>
+  sternbach: |-
+    (5) VS 417, SRHt <del>44.58</del> (32.52) (a. Capphaḷadeva), SMS 7041 = Dvi 105 (Nītidviṣaṣṭikā of Sundarapāṇḍya)
+
+- n: 6
+  same_as: 1
+  # Sternbach lists verse 1 three times (nos. 1, 6, 31) because of a minor variant in pāda a.
+
+- n: 7
+  metre: rathoddhatā
+  text:
+    - "etadatra pathikaikajīvitaṃ paśya śuṣyatitarāṃ mahatsaraḥ |"
+    - "dhiṅmudhāmbudhara ruddhasadgatirvardhitā kimiti ghaṭṭavāhinī ||"
+  translation: |-
+    (<i>acc. to</i> Haksar (2007, p. 32)): Look. how this lake, sole life support<br>
+    for travellers, is going dry!<br>
+    Fie, O cloud, you flood for nothing<br>
+    the riverside market and obstruct<br>
+    good people there from passing by.
+  variants:
+    - "a <i>°jīvitaṃ</i> Any, JS, VS, SMS, SR ] <i>jīvanaṃ</i> ŚP"
+    - "b <i>śuṣyatitarāṃ</i> Any, JS, ŚP, SMS, SR ] <i>śuṣyati katham</i> VS"
+    - "c <i>dhiṅ</i> Any, VS, ŚP, SR ] <i>re</i> JS, SMS"
+    - "d <i>kimiti</i> Any, JS, ŚP, SMS ] <i>kimiha</i> VS, SR"
+    - "d <i>ghaṭṭavāhinī</i> JS, SMS ] <i>haṭṭavāhinī</i> VS; <i>te'drivāhinī</i> Any, ŚP, SR"
+  sources: |-
+    Anyoktimuktāvalī xx.183: (p. 22 in KM 88) <i>akalajaladānyoktayaḥ</i>; Sūktimuktāvalī [JS] 13.9: prakāśavarṣasya, <i>meghapaddhatiḥ</i>; Subhāṣitāvalī [VS] 834: prakāśavarṣasya, <i>meghāḥ</i>; Śāṛṅgadharapaddhatiḥ [ŚP] 783: prakāśavarṣasya, <i>meghānyoktayaḥ</i> (42,19); Subhāṣitaratnabhandāgara [SR] p. 212 v. 23: <i>meghanyoktayaḥ</i>
+  sternbach: |-
+    JS 70.9, ŚP 783, VS 834, Any 22.183 an., SR 212.23, SSB [Subhāṣitasudhārantabhāṇḍāgāra] 591.29 (a Prakāśavarṣa), AP 48 (cf. ZDMG 27.633), SMS 7810
+
+- n: 8
+  metre: rathoddhatā
+  text:
+    - "evameva nahi jīvyate khalāttatra kā nṛpativallabhe kathā |"
+    - "pūrvameva hi suduḥsaho'nalaḥ kiṃ punaḥ prabalavāyuneritaḥ ||"
+  translation: |-
+    Certainly, even when things remain as they usually are, no one can subsist upon a wicked one , what to speak of a wicked one who becomes king's favourite? In fact, fire is unbearable already from the start, how much more so when blown up by a strong wind?
+  sources: |-
+    Subhāṣitāvalī 428: prakāśavarṣasya, <i>durjana-</i>; SMS 8108
+  sternbach: (8) VS 428, SMS 8108
+
+- n: 9
+  metre: vasantatilakā
+  text:
+    - "kalpadrumānvigatavāñchajane sumerau ratnānyagādhasalile saritāmadhīṣe |<sup>1< |sup>"
+    - "dhātrā śriyaṃ nidadhatā prakhaleṣu nityamatyujjvalaḥ khalu ghaṭe nihitaḥ<sup>2< |sup> pradīpaḥ ||"
+  translation: |-
+    The Creator, who for ever intrusted the wish-fulfilling trees to the Mountain Meru with its inhabitants free from desires, the jewels to the Ocean, the Lord of Rivers, with its deep waters, [and] the welfare (and kingly power) to the absolutely wicked ones, one will realize, has [also] placed a perfectly radiant lamp into a clay pot.
+  notes:
+    - |-
+      For the lack of any further evidence I keep with the variant of the more common <i>adhīśa-</i>. The variant is found in the printed vulgate of the <i>Subhāṣitāvalī</i> and reproduced in SMS.
+    - Note the stylistically refined use of the same <i>ni-dhā</i> in both cases.
+  sources: |-
+    Subhāṣitāvalī 3135: prakāśavarṣasya, <i>daivam</i> (vairāgyapaddhatyām)
+  sternbach: (9) VS 3135, SMS 9046
+
+- n: 10
+  metre: āryā
+  text:
+    - "kāryajñaḥ praṣṭavyo na punarmānyo mama priyo veti |"
+    - "gururapyāsanasevyaḥ priyānitambaḥ kadā mantrī ||"
+  translation: |-
+    One should seek advice from someone who knows what to do, but not because (<i>iti</i>) they are respected or dear to oneself. Can the buttocks of a beloved lady, though heavy (respectable) [and thus] ought to be honoured by offering them a seat, ever be sought as a councilor?<sup>1</sup>
+  notes:
+    - |-
+      Bhoja's short commentary in the <i>Śṛṅgāraprakāśa</i> (see Raghavan (1998, p. 426)) reads: <i>atra yo yasya mānyaḥ priyo vā sa tasya mantrīti sāmānyena mānyatvapriyatvābhyāṃ mānyapriyānuvṛttā praṣṭavyatā priyānitambadṛṣṭāntāvaṣṭambhaśobhinābhidhīyamānakāryajñatvābhāvasūcakena vacanena nivartyate/</i> “This verse [can be analyzed as follows]: ‘He who is respected by or beloved to someone is this person's councillor’ — in this way [one] generally [speaks of] the quality of being fit for seeking advice from that is followed [to exist] in a respectable or a beloved person on account of their [respective] qualities of being respected or beloved. This quality is blocked by an expression that is, [on the one hand], beautiful on the basis of an example of the buttocks of a beloved lady and that points, [on the other hand], towards [their] lack of quality of knowing what to do that is being spoken of [as decisive for a a person ‘fit for seeking advice from’, a ‘councillor’].”
+  sources: |-
+    Subhāṣitāvalī [VS] 2876: prakāśavarṣasya, <i>nītipaddhatiḥ</i>; Śṛṅgāraprakāśa ch. 8: Raghavan (1998, p. 426) points towards the attribution of this verse to Prakāśavarṣa in VS 2876 and remarks: <i>ko'yaṃ prakāśavarṣaḥ? na rasārṇavālaṃkārakāraḥ, yena śṛ.pra. evopajīvitaḥ |</i> “Who is this Prakāśavarṣa? He cannot be the author of <i>Rasārṇavalaṃkāra</i>, because the latter has himself drawn upon the <i>Śṛṅgāraprakāśa</i>.”; SMS: 9737
+  sternbach: (10) VS 2876, SMS 9737, (cf. C. Cappeller in Album Kern p. 243, No. 62)
+
+- n: 11
+  metre: āryā; gīti
+  text:
+    - "kṛpaṇasamṛddhīnāmapi bhoktāraḥ santi kecidatinipuṇāḥ |"
+    - "jalasaṃpado'mburāśeryānti layaṃ śaśvadaurvāgnau ||<sup>1< |sup>"
+  translation: |-
+    (<i>acc. to SMS vol. vi, p. 2944, trl. by A.A.R.</i>): Even of the accumulated wealth of a miser there are some clever people who are capable of enjoying it; the wealth of the waters of the ocean gets always consumed in the submarine fire.
+  notes:
+    - Variant readings cited acc. to SMS 11200 (vol. vi, p. 2944).
+  variants:
+    - "a <i>kṛpaṇa°</i> all sources ] <i>kṛpaṇasya</i> SRK"
+    - "d <i>yānti layaṃ śaśvadaurvāgnau</i> all sources ] <i>yānti vaśaṃ śaśvadauravāgnau</i> SRK; <i>yānti vaśaṃ sarvadaiva baḍavāgneḥ</i> ŚR, SR, SSB"
+  sources: |-
+    Subhāṣitāvalī [VS] 484: prakāśavarṣasya, <i>kadaryāḥ</i>; Śārṅgadharapaddhati [ŚP] 383: prakāśavarṣasya, <i>kṛpaṇanindā</i>; Subhāṣitaratnabhāṇḍāgāram [SR] 72.36: (p. 102,31) <i>kṛpaṇanindā</i>;
+  sternbach: |-
+    (11) VS 484, ŚP 383, AP 48, SR 72.36, SSB [Subhāṣitasudhāratnabhāṇḍāgāra] 342.36, SRK 62.14, ZDMG 27.633, SMS 11200
+
+- n: 12
+  metre: rathoddhatā
+  text:
+    - "kṣārataiva hi guṇastathāsti te yena na vrajati kaścidantikam |"
+    - "bhīṣaṇākṛti bibharṣi yādasāṃ cakramarṇava kimarthamagrataḥ ||"
+  translation: |-
+    Ocean! Certainly, the very salinity is such a quality of yours due to which no one [dares] to approach you. For what reason then do you keep in front of you a terrifying host/ army of sea-monsters?
+  sources: |-
+    Subhāṣitāvalī 860: prakāśavarṣasya, <i>samudraḥ</i>
+  sternbach: (12) VS 860, SMS 12149
+
+- n: 13
+  metre: āryā
+  text:
+    - "guṇavānasmi videśaḥ ka iva mametyeṣa durabhimānalavaḥ |"
+    - "añjanamakṣṇi virājati vinyastaṃ na punaradharamaṇau ||"
+  translation: |-
+    “I have many good qualities! What can be a foreign country for me?” — this is just a trace of bad pride. Kajal is beautiful when applied on the eyes, but not on the jewel of the lower lip. <sup>1</sup>
+  notes:
+    - |-
+      As pointed out by Prof. Isaacson this verse may bear a reference to a kind of doctrine formulated e.g. in the following “floating” verse: <i>svagṛhe pūjyate mūrkhaḥ svagrāme pūjyate prabhuḥ/ svadeśe pūjyate rājā vidvān sarvatra pūjyate//</i>
+  variants:
+    - "a <i>videśaḥ</i> VS, JS ] <i>viśeṣaḥ</i> SRHt"
+  sources: |-
+    Subhāṣitāvalī [VS] 2877: prakāśavarṣasya, <i>nītipaddhatiḥ</i>; Sūktimuktāvalī [JS] 110.37: prakāśavarṣasya, <i>nītipaddhatiḥ</i>; Sūktiratnahāra [SRHt] 163.142 (p. 199): (attribution “<i>raviguptasya</i>” is found after verse 144, verses 141-144 could thus possibly share this attribution) <i>sāmānyanītipaddhatiḥ</i>
+  sternbach: |-
+    (13) JS 406.37, VS 2877, SRHt 199.142 (a. (?) Ravigupta), SMS VII, (v. ABORI 48.152 (p. 27))
+
+- n: 14
+  metre: vaṃśasthā
+  text:
+    - "jagatsisṛkṣāpralayakriyāvidhau prayatnamunmeṣanimeṣavibhramam |"
+    - "vadanti yasyekṣaṇalolapakṣmaṇāṃ parāya tasmai parameṣṭhine namaḥ ||"
+  translation: |-
+    Obeisance to this Highest Supreme Lord, the playful twinkling and shutting of the swinging eyelashes of whose eyes they call His [perpetual] acts of creation and dissolution of the Universe!
+  sources: |-
+    Subhāṣitāvalī [VS] 4: prakāśavarṣasya, <i>namaskāra-</i>
+  sternbach: (14) VS 4, SMS VIII
+  parallels:
+    - source: Spandakārikā 1,1
+      text: "yasyonmeṣanimeṣābhyāṃ jagataḥ pralayodayau | taṃ śakticakravibhavaprabhavaṃ śaṅkaraṃ stumaḥ ||"
+    - source: Mokṣopāya 3,9.10
+      text: "yaśconmeṣanimeṣābhyāṃ vidheḥ pralayasambhavau | paśyettrilokyāḥ khasamaḥ sa jīvanmukta ucyate ||"
+    - source: Mokṣopāya 4,33.23
+      text: "svabhāvato'syāściddṛṣṭerye unmeṣanimeṣaṇe | jagadrūpānubhūtestāvetāvastamayodayau ||"
+
+- n: 15
+  metre: āryā
+  text:
+    - "durlabhalābho'pyaddhā kasyāpi bhavatyupadravāyaiva |"
+    - "rāhurahārayadamṛtaṃ samavāpya nijaṃ śarīramapi ||"
+  translation: |-
+    Certainly (<i>addhā</i>), even acquisition of a thing difficult to obtain [can] for some people cause only misfortune. Rāhu having obtained the <i>amṛtam</i>, lost his own body.
+  sources: |-
+    Subhāṣitāvalī [VS] 3118: prakāśavarṣasya, <i>daivam</i>
+  sternbach: (15) VS 3118
+
+- n: 16
+  metre: upajāti
+  text:
+    - "dūrīkṛtasvārthalavā janasya samudyatā ye bhuvi tāpaśāntyai |"
+    - "drumāsta evāgatikā na vidmaḥ prajāpaterāśayaleśamatra ||"
+  translation: |-
+    Those [beings] on this earth, who, even a trace of their self-interest gone, rise (are ready to act) in order to alleviate peoples' heat (afflictions), these are no one but trees, they cannot move. We certainly cannot understand even a little of Creator's intention behind it.
+  sources: |-
+    Subhāṣitāvalī 797: prakāśavarṣasya, <i>vṛkṣāḥ</i>
+  sternbach: (16) VS 797, Vjv [Vidagdhajanavallabhā] 84 (p. 150) (a. Prakāśavardhana)
+
+- n: 17
+  metre: upagīti (āryā)
+  text:
+    - "dhanabāhulyamahetuḥ ko'pi nisargeṇa muktakaraḥ |"
+    - "prāvṛṣikasyāmbumucaḥ saṃpattiḥ kimadhikāmbunidheḥ ||"
+  translation: |-
+    The abundance of wealth cannot be [accepted as] the probans (logical reason), [for] some people are generous just by birth. [Or is it the case that] the supply of a cloud [abundantly] releasing water during the rainy season is greater than that of an ocean?
+  sources: |-
+    Subhāṣitāvalī 522: prakāśavarṣasya, <i>udārāḥ</i>
+  sternbach: (17) VS 522
+
+- n: 18
+  metre: āryā
+  text:
+    - "na tadanukṛtaṃ manāgapi na vā jalaṃ sucirasevitaiḥ śītam |"
+    - "andhīkṛte kudīpaiḥ pratyuta dhūmena me nayane ||"
+  translation: |-
+    [Pādas a–b: translation still open.] On the contrary, my eyes are blinded by the smoke [produced] by bad lamps.<sup>1</sup>
+  notes:
+    - |-
+      This verse is unclear to me. According to the understanding of Mālavīya (1974, p. 149) (at this point I need to thank Judith Unterdörfler for her help in translation of the Hindī text to me), the verse could have been uttered by a person who, while wandering in a deep jungle on a mountain found a cave, on the qualities of which he contemplaites in the following way: by the abundance of grasses and straw (<i>ghās-phus</i> in Hindī, trl. of Skt <i>sucirasevita-</i> ?!?!) [found in this cave] there would neither be any echo (not sure why this quality should be desirable) nor there is cold water. On the contrary, by burning this straw-grasses at night my eyes would get blinded. I am really not sure if this translation can help.
+  sources: |-
+    Subhāṣitāvalī [VS] 959: prakāśavarṣasya, <i>saṃkīrṇa-</i>
+  sternbach: (18) VS 959
+
+- n: 19
+  metre: āryā
+  text:
+    - "na paraṃ phalati hi kiṃcitkhala evānarthamāvahati yāvat |"
+    - "mārayati sapadi viṣatarurāśrayamāṇaṃ śramāpanude ||"
+  translation: |-
+    Certainly, a rogue is not capable of anything else at all, he only brings about mischief. A poisonous tree immediately kills anyone who leans on it in order to remove his tiredness.
+  sources: |-
+    Subhāṣitāvalī 418: prakāśavarṣasya, <i>durjana-</i>
+  sternbach: (19) VS 418
+
+- n: 20
+  metre: vaṃśasthā
+  text:
+    - "namaḥ khalebhyaḥ ka ivāthavā na tānalaṃ namasyediha yo jijīviṣuḥ |"
+    - "vinaiva ye doṣamṛṣiprakāṇḍavannayanti śāpena rasātalaṃ narān ||<sup>1< |sup>"
+  translation: |-
+    Obeisance to the rogues! Or could there ever be anyone desirous for life who wouldn't sufficiently pay respect to them? They, as the best of Sages, even without any fault [on the side of people] guide them to Hell with their curses.<br>
+    %
+  notes:
+    - Cf. <a href="#v30">verse 30</a>.
+  sources: |-
+    Subhāṣitāvalī 326: prakāśavarṣasya, <i>durjana-</i>
+  sternbach: (20) VS 326
+
+- n: 21
+  metre: āryā
+  text:
+    - "paraparivādena guṇo veṣaviśeṣeṇa pauruṣātiśayaḥ |"
+    - "yatkiṃcanakāritayā nṛṇāṃ bhavedrājaputratvam ||"
+  translation: |-
+    By blame of others — good quality, by particularly chosen dress — excellence in manliness, by doing whatever they wish men acquire the quality of being a prince (rich kid).
+  sources: |-
+    Subhāṣitāvalī 2335: prakāśavarṣasya, <i>hāsya-</i>
+  sternbach: (21) VS 2335
+
+- n: 22
+  metre: āryā
+  text:
+    - "puṃsāmasamarthānāmupadravāyātmano bhavati kopaḥ |"
+    - "piṭharaṃ kvathadatimātraṃ nijapārśvānyeva dahatitarām ||"
+  translation: |-
+    For weak people anger becomes only harmful to themselves: a pot that is cooking too strongly (when the fire is too strong or one cooks for too long) burns its own sides.
+  sources: |-
+    Subhāṣitāvalī 2879: prakāśavarṣasya, <i>nītipaddhatiḥ</i>
+  sternbach: VS 2879, IS 4092 (?) = P (Pts 1.324, PtsK 1.368)
+
+- n: 23
+  metre: drutavilambitā
+  text:
+    - "marakatasya varaṃ malinātmatā tyajati jātu nijāṃ prakṛtiṃ na yaḥ |"
+    - "amalatāṃ sphaṭikasya dhigañjasā bhajati rūpamupāntagatasya yaḥ ||"
+  translation: |-
+    The impure nature of an emerald, which never ever changes its innate form, is better than the purity of a crystal, which immediately takes up the color of any object brought in its vicinity.
+  sources: |-
+    Subhāṣitāvalī [VS] 899: prakāśavarṣasya, <i>maṇayaḥ</i>
+  sternbach: (23) VS 899
+
+- n: 24
+  metre: vasantatilakā
+  text:
+    - "yācñāpadaṃ maraṇaduḥkhamivānubhāvya dattena kiṃ khalu bhavatyatibhūyasāpi |"
+    - "kalpadrumānparihasanta iveha santaḥ saṃkalpitairatidadatyakadarthitaṃ yat ||"
+  translation: |-
+    What is after all the point of even extremely generous giving if one first makes the receiver to beg for it, an undertaking as painful as death? Certainly, in this world, the good people, as if mocking the Wish-fulfilling Trees, abundantly give that what is useful just on account of peoples' wishes.
+  sources: |-
+    Subhāṣitāvalī 274: prakāśavarṣasya, <i>sajjanavarṇanam</i>
+  sternbach: (24) VS 274
+
+- n: 25
+  metre: anuṣṭubh
+  text:
+    - "lakṣmīsaṃparkarūpo'yaṃ doṣaḥ padmasya niścitam |"
+    - "yadayaṃ guṇasaṃdohadhāmanīndau parāṅmukhaḥ ||"
+  translation: |-
+    It is certain that the lotus must have committed this crime of uniting with Lakṣmī, the Goddess of Wealth, because it is averse to the moon, the treasure-store of a multitude of virtues.
+  variants:
+    - "a <i>°rūpo</i> JS, VS ] <i>jāto</i> ŚP, SR"
+    - "c <i>ayaṃ</i> JS, VS ] <i>eṣa</i> ŚP, SR"
+    - "d <i>°dhāmanīndau</i> JS, VS ] <i>dhāmni candre</i> ŚP, SR"
+  sources: |-
+    Sūktimuktāvalī [JS] 32.2: prakāśavarṣasya, <i>kamalapaddhatiḥ</i>; Subhāṣitāvalī [VS] 920: prakāśavarṣasya, <i>padmāḥ</i>; Śārṅgadharapaddhati [ŚP] 1139: ??, <i>kamalānyoktayaḥ</i> (69,7); Subhāṣitaratnabhandāgara [SR] p. 388 v. 207: ??, <i>jalacarānyoktayaḥ: kamalāni</i>
+  sternbach: (25) JS 105.2, VS 920
+
+- n: 26
+  metre: vasantatilakā
+  text:
+    - "lajjāmahe vayamaho bhṛśamapyaneke sāṃyātrikāḥ salilarāśimamī viśanti |"
+    - "skandhādhiropitatadīyataṭopakaṇṭhakaupeyakāmbudṛtayo yadudīrṇatṛṣṇāḥ ||"
+  translation: |-
+    Oh my! Even though we may be ashamed a lot, those numerous sea-merchants enter the ocean, because, [allthough] their bags filled with well water are worn over the shoulders at their sides, their thirst is [nonetheless] excited.<sup>1</sup>
+  notes:
+    - The translation of this verse is not clear to me.
+  variants:
+    - "a <i>bhṛśamapyaneke</i> VS ] <i>vacane'pi hanta</i> SR"
+    - "c <i>skandhā°</i> VS ] <i>aaṃsā</i> SR"
+    - "d <i>°kaupeya°</i> SR ] <i>kauleya</i> VS"
+  sources: |-
+    Subhāṣitāvalī [VS] 867: prakāśavarṣasya, <i>samudraḥ</i>; Subhāṣitaratnabhandāgara [SR] p. 341 v. 20: ??, <i>samudrānyoktayaḥ</i>
+  sternbach: (26) VS 867
+
+- n: 27
+  metre: śārdūlavikrīḍitā
+  text:
+    - "vandyānnindati duḥkhitānupahasatyābādhate bāndhavāñ"
+    - "chūrāndveṣṭi dhanacyutānparibhavatyājñāpayatyāśritān |"
+    - "guhyāni prakaṭīkaroti ghaṭayanyatnena vairāśayaṃ"
+    - "brūte śīghramavācyamujjhati guṇāngṛhṇāti doṣānkhalaḥ ||<sup>1< |sup>"
+  translation: |-
+    (<i>Ingalls, p. 353</i>): The villain slanders worthy men and laughs at the unhappy,<br>
+    hurts his friends, hates men of courage, insults the poor,<br>
+    and is ever giving orders to dependents.<br>
+    He opens secrets, lays the ground for quarrels<sup>2</sup><br>
+    and speaks whatever would be better left unspoken,<br>
+    for having given up all virtue<sup>3</sup> he is quick to find a vice.
+  notes:
+    - |-
+      From the point of the literary composition, I would personally, perhaps, opt for a version combining the reading of the <i>Subhāṣitaratnakośa</i> in the <i>pāda-</i> C and that of the <i>Subhāṣitāvalī</i> in the <i>pāda-</i> D, so that all attributes to <i>khala-</i> would be expressed with finite verbs. Considering the versions as they stand, I have a slight preference for the one found in the <i>Subhāṣitaratnakośa</i>.
+    - |-
+      The reading of the <i>Subhāṣitāvalī</i> differs here: “He opens secrets while diligently engendering hostile intention(s)”. As for Ingalls' translation “lays the ground for quarrels”, I would, perhaps, slightly change it to smth. like “he sets people against each other” (lit.: makes them to be receptacles of mutual enimity).
+    - |-
+      Here, again, <i>Subhāṣitāvalī</i> differs and reads instead of a <i>bahuvrīhi-</i>attribute a verbal one: “he abandons virtues”.
+  variants:
+    - "c <i>ghaṭayanyatnena vairāśayaṃ</i> VS ] <i>ghaṭayatyanyonyavairāśrayān</i> SkV"
+    - "d <i>ujjhati guṇān</i> VS ] <i>ujjhitaguṇo</i> SkV"
+  sources: |-
+    Subhāṣitāvalī 459: prakāśavarṣasya, <i>durjana-</i>; Subhāṣitaratnakośa [SkV] 38.21 *(1274): anonym., <i>asadvrajyā</i>
+  sternbach: (27) VS 459, SkV 1274
+
+- n: 28
+  metre: vasantatilakā
+  text:
+    - "śuddhaḥ sa eva kulajaśca sa eva dhīraḥ ślāghyo vipatsvapi na muñcati yaḥ svabhāvam |"
+    - "taptaṃ yathā dinakarasya marīcijālairdehaṃ tyajedapi himaṃ na tu śītalatvam ||"
+  translation: |-
+    Only such a praiseworthy firm person [should be known as] pure and of noble origin who even in difficulties does not give up his natural disposition: just as the snow melted by thousands of sun rays adandons its form but not its coolness.
+  sources: |-
+    Subhāṣitāvalī [VS] 273: prakāśavarṣasya, <i>sajjanavarṇana</i>-
+  sternbach: (28) VS 273
+
+- n: 29
+  metre: āryā
+  text:
+    - "sahasiddhamidaṃ mahatāṃ dhaneṣvanāsthā guṇeṣu kṛpaṇatvam |"
+    - "paraduḥkhe kātaratā mahacca dhairyaṃ svaduḥkheṣu ||"
+  translation: |-
+    These [qualities] are innate to the Great Ones: lack of reliance upon material goods, hoarding of virtues, cowardice towards others' pain and great firmness with regards to own sufferings.
+  sources: |-
+    Subhāṣitāvalī 248: prakāśavarṣasya, <i>sajjanavarṇana-</i>
+  sternbach: (29) VS 248
+
+- n: 30
+  metre: āryā
+  text:
+    - "stabdhaprakṛtirloke bahumānamupaiti nātiśayanamraḥ |"
+    - "sphuṭamatrodāharaṇaṃ payodharāḥ kuvalayākṣīṇām ||"
+  translation: |-
+    An inwardly firm person obtains high esteem in the world without bowing down too deeply (without being over-submissive). For this [behaviour] there is a very clear example: the breasts of the lotus-eyed girls, [which, when firm, can obtain a big size without drooping].
+  variants:
+    - "d <i>payodharāḥ</i> JS ] <i>payodharaḥ</i> VS"
+  sources: |-
+    Sūktimuktāvalī [JS] 110.38 (p. 406): prakāśavarṣasya, <i>nītipaddhatiḥ</i>; Subhāṣitāvalī [VS] 2878: prakāśavarṣasya, <i>nītipaddhatiḥ</i>; Sūktiratnahāra [SRHt] 28.25 (p. 30): ?? (“<i>vallabhadevasya</i>” after 25-28), <i>śrutapraśaṃsāpaddhatiḥ</i>
+  sternbach: (30) JS 406.38, VS <del>2870</del>2878
+
+- n: 31
+  same_as: 1
+
+- n: 32
+  metre: āryā
+  text:
+    - "svārthanirapekṣa eva hi paropaghāto'satāṃ vyasanameva |"
+    - "aśanāyodanyā vā viramati phaṇino na dandaśataḥ ||<sup>1< |sup>"
+  translation: |-
+    In fact, the injury of others without a view on personal profit is the strongest addiction of the rogues. Neither hunger nor thirst of a snake disappear after a bite.<sup>2</sup>
+  notes:
+    - |-
+      Cf. VidSrk 38.16 (1269): pariśuddhām api vṛttiṃ samāśrito durjanaḥ parān vyathate/ pavanāśino 'pi bhujagāḥ paropaghātaṃ na muñcanti// *raviguptasya
+    - |-
+      As pointed out by Prof. Isaacson, the idea that the most cruel among the wicked ones harm others just for the sake of harming and not even (as the “usual” wicked) for the sake of gaining some personal profit, reminds us of one of Bhartṛhari's <i>nīti-</i>verses: <i>eke satpuruṣāḥ parārthaghaṭakāḥ svārthaṃ parityajanti ye sāmānyās tu parārtham udyamabhṛtaḥ svārthāvirodhena ye/ te 'mī mānuṣarākṣasāḥ parahitaṃ svārthāya nighnanti ye ye tu ghnanti nirarthakaṃ parahitaṃ te ke na jānīmahe//</i>
+  sources: |-
+    Subhāṣitāvalī 419: prakāśavarṣasya, <i>durjana-</i>
+

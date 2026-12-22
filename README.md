@@ -66,6 +66,15 @@ The menu has six sections. Each section is a folder in `_pages/`:
 3. A planned page without text: add `empty: true` both in its front matter
    and in `menu.yml`. The menu then shows it in grey with "(planned)".
 
+## Adding or editing verses (Prakāśavarṣa)
+
+The verses live in data files, one entry per verse:
+`_data/verses/anthologies.yml` and `_data/verses/laghutika.yml`.
+Each entry has `n` (the number), `metre`, `text` (one line per half-verse),
+`translation`, and optionally `notes`, `variants`, `sources`, `sternbach`,
+`parallels`, `witnesses`. Use `<i>…</i>` for italics and `<sup>1</sup>` for a
+note number. The page layout comes from `_includes/verse.html`.
+
 ## Writing a research note
 
 Create `_notes/2027-03-15-short-title.md`:
