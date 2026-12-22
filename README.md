@@ -49,7 +49,7 @@ The menu has six sections. Each section is a folder in `_pages/`:
 | Research bibliography | `_bibliography/references.bib` |
 | Your own outputs (Outputs page) | `_bibliography/outputs.bib` |
 | Images | `assets/img/` |
-| Fonts (Luciole, Noto Sans Sharada) and their licences | `assets/fonts/` |
+| Fonts (Luciole, Satisar Sharada) and their licences | `assets/fonts/` |
 | Site title, funding texts, citation style | `_config.yml` |
 | Look and feel: colours and fonts (first block) | `assets/css/style.scss` |
 | Logo (gaṇa traced from the Śāradā manuscript), tab icon, link-preview image | `assets/img/logo/`, `assets/img/og-image.png` |
