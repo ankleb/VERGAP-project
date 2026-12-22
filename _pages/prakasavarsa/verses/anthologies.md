@@ -16,8 +16,8 @@ The verses and their discussion are taken from my PhD thesis (Klebanov 2016, pp.
 
 Each verse is followed by:
 
-- **Variants**: the lemma with its sources, then the variant readings, for the *pāda* named first (a–d);
-- **Sources**: the locus of the verse in each anthology, with the verse number, the attribution and the name of the chapter;
+- **Variants**: for the *pāda* named first (a–d), the reading adopted with its sources, then each variant with its sources;
+- **Sources**: the locus of the verse in each anthology, with the abbreviation used in the variants, the verse number, the attribution and the name of the chapter;
 - **Sternbach**: Sternbach's entry for the verse, given for comparison.
 
 Verse 3, by Bhallaṭa, is reproduced for the sake of completeness and set in grey.
