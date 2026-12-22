@@ -2,10 +2,11 @@
 # Numbering and order follow Sternbach 1980, vol. ii, pp. 62f.
 # Converted from the dissertation chapter (section 5.1.3). Formatting: <i>…</i> for italics.
 # Fields: n (number), metre, text (one line per half-verse), translation, notes, variants, sources, sternbach,
-#   parallels, not_by (verse by another author), same_as (duplicate entry in Sternbach).
+#   parallels, phd (page in Klebanov 2016), not_by (verse by another author), same_as (duplicate entry in Sternbach).
 
 - n: 1
   metre: āryā
+  phd: "166"
   text:
     - "alpenaiva guṇena hi kaścilloke prasiddhimupayāti |"
     - "ekena kareṇa gajaḥ karī na sūryaḥ sahasreṇa ||"
@@ -23,6 +24,7 @@
 
 - n: 2
   metre: vasantatilakā
+  phd: "167"
   text:
     - "ādāyi vāri yata eva jahāti bhūyastatraiva yaḥ sa jaladaḥ prathamo jaḍānām |"
     - "vāntaṃ pratīpsati tadeva tadeva yastu srotaḥpatiḥ sa nirapatrapasārthavāhaḥ ||"
@@ -36,6 +38,7 @@
 
 - n: 3
   metre: śārdūlavikrīḍitā
+  phd: "167"
   not_by: Bhallaṭa
   text:
     - "āmrāḥ kiṃ phalabhāranamraśiraso ramyāḥ kimūṣmacchidaḥ"
@@ -52,6 +55,7 @@
 
 - n: 4
   metre: vasantatilakā
+  phd: "168"
   text:
     - "ucchṛṅkhalena nirapekṣatayonmadena yenākulīkṛtamidaṃ kariṇā babhūva |"
     - "dattvā padaṃ śirasi hastipakārbhakeṇa mandaḥ kathaṃ gamita eṣa vaśaṃ prasahya ||"
@@ -63,6 +67,7 @@
 
 - n: 5
   metre: āryā
+  phd: "168"
   text:
     - "upakṛtireva khalānāṃ doṣasya garīyaso bhavati hetuḥ |"
     - "anukūlācaraṇena hi kupyanti vyādhayo'tyartham ||"
@@ -81,6 +86,7 @@
 
 - n: 7
   metre: rathoddhatā
+  phd: "168"
   text:
     - "etadatra pathikaikajīvitaṃ paśya śuṣyatitarāṃ mahatsaraḥ |"
     - "dhiṅmudhāmbudhara ruddhasadgatirvardhitā kimiti ghaṭṭavāhinī ||"
@@ -103,6 +109,7 @@
 
 - n: 8
   metre: rathoddhatā
+  phd: "169"
   text:
     - "evameva nahi jīvyate khalāttatra kā nṛpativallabhe kathā |"
     - "pūrvameva hi suduḥsaho'nalaḥ kiṃ punaḥ prabalavāyuneritaḥ ||"
@@ -114,6 +121,7 @@
 
 - n: 9
   metre: vasantatilakā
+  phd: "169"
   text:
     - "kalpadrumānvigatavāñchajane sumerau ratnānyagādhasalile saritāmadhīṣe |<sup>1< |sup>"
     - "dhātrā śriyaṃ nidadhatā prakhaleṣu nityamatyujjvalaḥ khalu ghaṭe nihitaḥ<sup>2< |sup> pradīpaḥ ||"
@@ -129,6 +137,7 @@
 
 - n: 10
   metre: āryā
+  phd: "170"
   text:
     - "kāryajñaḥ praṣṭavyo na punarmānyo mama priyo veti |"
     - "gururapyāsanasevyaḥ priyānitambaḥ kadā mantrī ||"
@@ -143,6 +152,7 @@
 
 - n: 11
   metre: āryā; gīti
+  phd: "170"
   text:
     - "kṛpaṇasamṛddhīnāmapi bhoktāraḥ santi kecidatinipuṇāḥ |"
     - "jalasaṃpado'mburāśeryānti layaṃ śaśvadaurvāgnau ||<sup>1< |sup>"
@@ -160,6 +170,7 @@
 
 - n: 12
   metre: rathoddhatā
+  phd: "171"
   text:
     - "kṣārataiva hi guṇastathāsti te yena na vrajati kaścidantikam |"
     - "bhīṣaṇākṛti bibharṣi yādasāṃ cakramarṇava kimarthamagrataḥ ||"
@@ -171,6 +182,7 @@
 
 - n: 13
   metre: āryā
+  phd: "171"
   text:
     - "guṇavānasmi videśaḥ ka iva mametyeṣa durabhimānalavaḥ |"
     - "añjanamakṣṇi virājati vinyastaṃ na punaradharamaṇau ||"
@@ -188,6 +200,7 @@
 
 - n: 14
   metre: vaṃśasthā
+  phd: "172"
   text:
     - "jagatsisṛkṣāpralayakriyāvidhau prayatnamunmeṣanimeṣavibhramam |"
     - "vadanti yasyekṣaṇalolapakṣmaṇāṃ parāya tasmai parameṣṭhine namaḥ ||"
@@ -206,6 +219,7 @@
 
 - n: 15
   metre: āryā
+  phd: "172"
   text:
     - "durlabhalābho'pyaddhā kasyāpi bhavatyupadravāyaiva |"
     - "rāhurahārayadamṛtaṃ samavāpya nijaṃ śarīramapi ||"
@@ -217,6 +231,7 @@
 
 - n: 16
   metre: upajāti
+  phd: "172"
   text:
     - "dūrīkṛtasvārthalavā janasya samudyatā ye bhuvi tāpaśāntyai |"
     - "drumāsta evāgatikā na vidmaḥ prajāpaterāśayaleśamatra ||"
@@ -228,6 +243,7 @@
 
 - n: 17
   metre: upagīti (āryā)
+  phd: "173"
   text:
     - "dhanabāhulyamahetuḥ ko'pi nisargeṇa muktakaraḥ |"
     - "prāvṛṣikasyāmbumucaḥ saṃpattiḥ kimadhikāmbunidheḥ ||"
@@ -239,6 +255,7 @@
 
 - n: 18
   metre: āryā
+  phd: "173"
   text:
     - "na tadanukṛtaṃ manāgapi na vā jalaṃ sucirasevitaiḥ śītam |"
     - "andhīkṛte kudīpaiḥ pratyuta dhūmena me nayane ||"
@@ -253,6 +270,7 @@
 
 - n: 19
   metre: āryā
+  phd: "173"
   text:
     - "na paraṃ phalati hi kiṃcitkhala evānarthamāvahati yāvat |"
     - "mārayati sapadi viṣatarurāśrayamāṇaṃ śramāpanude ||"
@@ -264,6 +282,7 @@
 
 - n: 20
   metre: vaṃśasthā
+  phd: "173f."
   text:
     - "namaḥ khalebhyaḥ ka ivāthavā na tānalaṃ namasyediha yo jijīviṣuḥ |"
     - "vinaiva ye doṣamṛṣiprakāṇḍavannayanti śāpena rasātalaṃ narān ||<sup>1< |sup>"
@@ -278,6 +297,7 @@
 
 - n: 21
   metre: āryā
+  phd: "174"
   text:
     - "paraparivādena guṇo veṣaviśeṣeṇa pauruṣātiśayaḥ |"
     - "yatkiṃcanakāritayā nṛṇāṃ bhavedrājaputratvam ||"
@@ -289,6 +309,7 @@
 
 - n: 22
   metre: āryā
+  phd: "174"
   text:
     - "puṃsāmasamarthānāmupadravāyātmano bhavati kopaḥ |"
     - "piṭharaṃ kvathadatimātraṃ nijapārśvānyeva dahatitarām ||"
@@ -300,6 +321,7 @@
 
 - n: 23
   metre: drutavilambitā
+  phd: "174"
   text:
     - "marakatasya varaṃ malinātmatā tyajati jātu nijāṃ prakṛtiṃ na yaḥ |"
     - "amalatāṃ sphaṭikasya dhigañjasā bhajati rūpamupāntagatasya yaḥ ||"
@@ -311,6 +333,7 @@
 
 - n: 24
   metre: vasantatilakā
+  phd: "175"
   text:
     - "yācñāpadaṃ maraṇaduḥkhamivānubhāvya dattena kiṃ khalu bhavatyatibhūyasāpi |"
     - "kalpadrumānparihasanta iveha santaḥ saṃkalpitairatidadatyakadarthitaṃ yat ||"
@@ -322,6 +345,7 @@
 
 - n: 25
   metre: anuṣṭubh
+  phd: "175"
   text:
     - "lakṣmīsaṃparkarūpo'yaṃ doṣaḥ padmasya niścitam |"
     - "yadayaṃ guṇasaṃdohadhāmanīndau parāṅmukhaḥ ||"
@@ -337,6 +361,7 @@
 
 - n: 26
   metre: vasantatilakā
+  phd: "175"
   text:
     - "lajjāmahe vayamaho bhṛśamapyaneke sāṃyātrikāḥ salilarāśimamī viśanti |"
     - "skandhādhiropitatadīyataṭopakaṇṭhakaupeyakāmbudṛtayo yadudīrṇatṛṣṇāḥ ||"
@@ -354,6 +379,7 @@
 
 - n: 27
   metre: śārdūlavikrīḍitā
+  phd: "176"
   text:
     - "vandyānnindati duḥkhitānupahasatyābādhate bāndhavāñ"
     - "chūrāndveṣṭi dhanacyutānparibhavatyājñāpayatyāśritān |"
@@ -382,6 +408,7 @@
 
 - n: 28
   metre: vasantatilakā
+  phd: "177"
   text:
     - "śuddhaḥ sa eva kulajaśca sa eva dhīraḥ ślāghyo vipatsvapi na muñcati yaḥ svabhāvam |"
     - "taptaṃ yathā dinakarasya marīcijālairdehaṃ tyajedapi himaṃ na tu śītalatvam ||"
@@ -393,6 +420,7 @@
 
 - n: 29
   metre: āryā
+  phd: "177"
   text:
     - "sahasiddhamidaṃ mahatāṃ dhaneṣvanāsthā guṇeṣu kṛpaṇatvam |"
     - "paraduḥkhe kātaratā mahacca dhairyaṃ svaduḥkheṣu ||"
@@ -404,6 +432,7 @@
 
 - n: 30
   metre: āryā
+  phd: "177"
   text:
     - "stabdhaprakṛtirloke bahumānamupaiti nātiśayanamraḥ |"
     - "sphuṭamatrodāharaṇaṃ payodharāḥ kuvalayākṣīṇām ||"
@@ -420,6 +449,7 @@
 
 - n: 32
   metre: āryā
+  phd: "178"
   text:
     - "svārthanirapekṣa eva hi paropaghāto'satāṃ vyasanameva |"
     - "aśanāyodanyā vā viramati phaṇino na dandaśataḥ ||<sup>1< |sup>"

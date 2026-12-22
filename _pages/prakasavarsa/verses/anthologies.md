@@ -6,13 +6,13 @@ last_updated: 2026-12-22
 references: true
 ---
 
-{% nocite sternbach1978 sternbach1980 raghavan1998 haksar2007 ingalls1965 vasudeva2005 malaviya1974 %}
+{% nocite klebanov2016 sternbach1978 sternbach1980 raghavan1998 haksar2007 ingalls1965 vasudeva2005 malaviya1974 %}
 
 Sternbach (1980, vol. ii, pp. 62f.) records a relatively high number of verses, that is 32, attributed to the poet(s) called Prakāśavarṣa in different anthologies.[^kumaradasa] This number should, however, be reduced to 29: firstly, on account of a really minor variant in the first *pāda*, Sternbach lists a single verse three times (under nos. [1](#v1), [6](#v6) and [31](#v31)); secondly, verse [no. 3](#v3) is not written by Prakāśavarṣa.
 
 All of the recorded verses are found in the *Subhāṣitāvalī* of Vallabhadeva, and the great majority of them occur in no other known anthology.
 
-Below I present all the verses listed in Sternbach's catalogue, in his (alphabetical) order, along with their variant readings and my tentative translations (translations by other scholars are marked as such).[^isaacson] In my own translations I have not attempted any poetic beauty but have aimed mainly at reproducing the gist of each verse.
+The verses and their discussion are taken from my PhD thesis (Klebanov 2016, pp. 160–178), [available online](https://ediss.sub.uni-hamburg.de/handle/ediss/8170). Below I present all the verses listed in Sternbach's catalogue, in his (alphabetical) order, along with their variant readings and my tentative translations (translations by other scholars are marked as such).[^isaacson] In my own translations I have not attempted any poetic beauty but have aimed mainly at reproducing the gist of each verse.
 
 Each verse is followed by:
 

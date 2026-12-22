@@ -36,6 +36,10 @@
     <dt>Sources</dt>
     <dd>{{ v.sources }}</dd>
     {%- endif %}
+    {%- if v.phd or v.sternbach %}
+    <dt>References</dt>
+    <dd>{% if v.phd %}<a href="#klebanov2016">Klebanov 2016</a>, p. {{ v.phd }}{% endif %}{% if v.phd and v.sternbach %}; {% endif %}{% if v.sternbach %}<a href="#sternbach1980">Sternbach 1980</a>, vol. 2, pp. 62f.{% endif %}</dd>
+    {%- endif %}
     {%- if v.sternbach %}
     <dt>Sternbach</dt>
     <dd>{{ v.sternbach }}</dd>
