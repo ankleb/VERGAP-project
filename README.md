@@ -75,6 +75,11 @@ Each entry has `n` (the number), `metre`, `text` (one line per half-verse),
 `parallels`, `witnesses`. Use `<i>…</i>` for italics and `<sup>1</sup>` for a
 note number. The page layout comes from `_includes/verse.html`.
 
+Enter the Sanskrit in Roman transliteration only. The switch above the verses
+(Roman, Devanāgarī, Śāradā) converts it in the visitor's browser; the code is in
+`assets/js/site.js`. You can put spaces between words ("evam eva", "suduḥsaho
+'nalaḥ"): Devanāgarī and Śāradā close them up wherever the letters join.
+
 ## Writing a research note
 
 Create `_notes/2027-03-15-short-title.md`:

@@ -9,4 +9,4 @@ visitor data goes to a third party.
   from https://www.luciole-vision.com/. Credit is given in the site footer.
 - **Noto Sans Sharada** (NotoSansSharada-Regular-sharada.woff2), © Google,
   licensed under the SIL Open Font License 1.1. Only the Śāradā characters,
-  used for the title on the home page.
+  used for the title on the home page and for the verses.
