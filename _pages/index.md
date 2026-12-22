@@ -3,7 +3,7 @@ layout: home
 title: Home
 permalink: /
 # The title block on the home page:
-sharada: 𑆓𑆟𑆥𑆳𑆜𑆮𑆴𑆮𑆸𑆠𑆴𑆂
+sharada: 𑆓𑆟𑆥𑆳𑆜𑆮𑆴<span class="closer">𑆮𑆸</span>𑆠𑆴𑆂   # "closer" narrows the gap after vṛ
 heading: Editing the <i>Gaṇapāṭhavivṛti</i> of Prakāśavarṣa
 subheading: "Verse, Grammar, Pedagogy: a ninth-century Kashmiri teaching text on Pāṇini’s lists"
 ---
